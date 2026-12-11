@@ -1,0 +1,73 @@
+# A2 work, study, public services
+job|n|et|工作；职位|job|jobbet, job, jobbene|ˈdʒʌb|English-style j.|få et job; søge job; studiejob|Jeg har fået et {job} som studentermedhjælper.|我找到了一份学生助理的工作。|I've got a job as a student assistant.||work
+fritid|n|en|空闲时间|free time, spare time|fritiden|ˈfʁiˌtiðˀ||i min fritid; fritidsjob|Hvad laver du i din {fritid}?|你空闲时做什么？|What do you do in your free time?||leisure
+ferie|n|en|假期|holiday, vacation|ferien, ferier, ferierne|ˈfeːʁjə||holde ferie; på ferie; sommerferie|Vi skal på {ferie} i Italien i juli.|我们七月去意大利度假。|We're going on holiday to Italy in July.||leisure,travel
+fri|adj||空闲的；不上班的；自由的|free, off (work)|frit, frie|ˈfʁiˀ||have fri; tage fri; fri adgang|Jeg har {fri} på fredag.|我周五休息。|I've got Friday off.||work
+fuldtid|n|en|全职|full time|fuldtiden|ˈfulˌtiðˀ|d silent in fuld.|arbejde på fuldtid; fuldtidsjob|Hun arbejder på {fuldtid} på et hospital.|她在一家医院全职工作。|She works full time at a hospital.||work
+deltid|n|en|兼职|part time|deltiden|ˈdeːlˌtiðˀ||arbejde på deltid|Jeg arbejder på {deltid} ved siden af studiet.|我在读书之余兼职工作。|I work part time alongside my studies.||work
+vagt|n|en|班次；值班|shift; guard|vagten, vagter, vagterne|ˈvaɡd||tage en vagt; aftenvagt; nattevagt|Jeg har en {vagt} på caféen i aften.|我今晚在咖啡馆有个班。|I've got a shift at the café tonight.||work
+møde|n|et|会议；见面|meeting|mødet, møder, møderne|ˈmøːðə|Soft d.|holde møde; være til møde|Jeg er til {møde} til klokken to.|我开会到两点。|I'm in a meeting until two.||work
+opgave|n|en|任务；作业|task; assignment|opgaven, opgaver, opgaverne|ˈʌbˌɡæːvə||løse en opgave; aflevere en opgave|Vi skal aflevere {opgaven} på fredag.|我们周五要交作业。|We have to hand in the assignment on Friday.||work,education
+aflevere|v||交（作业）；归还|to hand in; to return|afleverer, afleverede, afleveret|ˈɑwleˌveːˀɐ|af- is [ɑw].|aflevere en opgave; aflevere nøglen|Du skal {aflevere} nøglerne, når du flytter.|搬走时你要交还钥匙。|You have to hand in the keys when you move out.||education,housing
+løse|v||解决|to solve|løser, løste, løst|ˈløːsə||løse et problem; løse en opgave|Vi skal nok {løse} problemet.|我们一定会解决这个问题。|We'll sort the problem out.||work
+problem|n|et|问题|problem|problemet, problemer, problemerne|pʁoˈbleːˀm|Stress on -blem.|have et problem; intet problem|Det er ikke noget {problem}.|这没问题。|That's no problem.||work
+hjælp|n|en|帮助|help|hjælpen|ˈjɛlˀb|hj is [j].|have brug for hjælp; tak for hjælpen|Tak for {hjælpen}!|谢谢你的帮助！|Thanks for the help!||social
+brug for|phr||需要|need (have brug for)|(have brug for)|ˈbʁɔˀ fɒ||have brug for hjælp|Har du {brug} {for} hjælp?|你需要帮助吗？|Do you need help?||daily-life
+behøve|v||需要|to need (to)|behøver, behøvede, behøvet|beˈhøːˀvə|Stress on -hø-.|du behøver ikke|Du {behøver} ikke at tage sko af.|你不用脱鞋。|You don't need to take your shoes off.||daily-life
+mangle|v||缺少|to lack, to be missing|mangler, manglede, manglet|ˈmɑŋlə||mangle noget; der mangler|Vi {mangler} mælk og brød.|我们缺牛奶和面包。|We're out of milk and bread.||daily-life
+klar|adj||准备好的；清楚的|ready; clear|klart, klare|ˈklɑːˀ||være klar; gøre sig klar; det er klart|Er du {klar} til at gå?|你准备好走了吗？|Are you ready to go?||daily-life
+parat|adj||准备好的|ready, prepared|parat, parate|paˈʁɑːˀt|Stress on -rat.|være parat til|Er alle {parate}? Så starter vi.|大家都准备好了吗？那我们开始。|Is everyone ready? Then let's start.||daily-life
+ledig|adj||空闲的；失业的|available, vacant; unemployed|ledigt, ledige|ˈleːði|Soft d.|ledig stilling; ledig plads|Er der en {ledig} plads her?|这里有空位吗？|Is there a free seat here?||work,daily-life
+stilling|n|en|职位|position, post|stillingen, stillinger, stillingerne|ˈsdeleŋ||søge en stilling; ledig stilling|Jeg har søgt en {stilling} hos Novo Nordisk.|我申请了诺和诺德的一个职位。|I've applied for a position at Novo Nordisk.|formal|work
+jobsamtale|n|en|面试|job interview|jobsamtalen, jobsamtaler, jobsamtalerne|ˈdʒʌbˈsɑmˌtæːlə||komme til jobsamtale|Jeg er blevet inviteret til {jobsamtale}.|我被邀请去面试。|I've been invited to a job interview.||work
+CV|n|et|简历|CV, résumé|CV'et, CV'er|seːˈveˀ|Said as letters: se-ve.|sende sit CV; opdatere sit CV|Husk at opdatere dit {CV}.|记得更新你的简历。|Remember to update your CV.||work
+studerende|n|en|学生（大学）|student|den studerende, studerende, de studerende|sduˈdeːˀʁənə|Stress on -de-.|som studerende; studerende på DTU|Der er mange internationale {studerende} på DTU.|DTU 有很多国际学生。|There are many international students at DTU.||education
+elev|n|en|学生（中小学）；学徒|pupil; trainee|eleven, elever, eleverne|eˈleːˀw|v is [w].|en elev i 8. klasse|Klassen har 24 {elever}.|这个班有 24 名学生。|The class has 24 pupils.||education
+undervisning|n|en|教学；上课|teaching, classes|undervisningen|ˈɔnɐˌviˀsneŋ||have undervisning; undervisningen starter|{Undervisningen} starter klokken ni.|九点开始上课。|Classes start at nine.||education
+kursus|n|et|课程|course|kurset, kurser, kurserne|ˈkʰuɐ̯sus||tage et kursus; gå på kursus|Jeg tager et {kursus} i dansk udtale.|我在上丹麦语发音课。|I'm taking a course in Danish pronunciation.||education
+eksamen|n|en|考试|exam|eksamenen, eksamener, eksamenerne|ɛɡ̊ˈsæːmn̩|Stress on -sa-.|gå til eksamen; bestå eksamen|Jeg har {eksamen} i næste uge.|我下周考试。|I have an exam next week.||education
+bestå|v||通过（考试）|to pass (an exam)|består, bestod, bestået|beˈsdɔˀ|Stress on -stå.|bestå en eksamen; bestå af (= consist of)|Hun {bestod} eksamen med 12.|她以12分通过了考试。|She passed the exam with a 12.||education
+dumpe|v||不及格|to fail (an exam)|dumper, dumpede, dumpet|ˈdɔmbə||dumpe til eksamen|Jeg var bange for at {dumpe}.|我很怕不及格。|I was afraid I'd fail.||education
+karakter|n|en|分数；性格|grade; character|karakteren, karakterer, karaktererne|kʰaʁɑɡ̊ˈteɐ̯ˀ|Stress on -ter.|få en god karakter|Hvilken {karakter} fik du?|你得了几分？|What grade did you get?||education
+lektie|n|en|作业；功课|homework (piece)|lektien, lektier, lektierne|ˈlɛɡ̊ɕə|ti is [ɕ].|lave lektier|Børnene laver {lektier} efter skole.|孩子们放学后做作业。|The children do their homework after school.||education
+fag|n|et|科目；专业|subject; trade|faget, fag, fagene|ˈfæːˀ|g silent; stød.|mit yndlingsfag; et fag på universitetet|Hvad er dit yndlings{fag}?|你最喜欢的科目是什么？|What's your favourite subject?||education
+uddannelse|n|en|教育；学业|education, training|uddannelsen, uddannelser, uddannelserne|ˈuðˌdanˀl̩sə|ud- is [uð].|tage en uddannelse; en videregående uddannelse|Hvilken {uddannelse} har du?|你受过什么教育？|What education do you have?||education
+universitet|n|et|大学|university|universitetet, universiteter, universiteterne|univæɐ̯siˈteːˀt|Stress on -tet.|læse på universitetet|Hun læser medicin på {universitetet}.|她在大学读医学。|She studies medicine at university.||education
+semester|n|et|学期|semester, term|semesteret, semestre, semestrene|seˈmɛsdɐ|Stress on -mes-.|næste semester|Hvornår starter næste {semester}?|下学期什么时候开始？|When does next semester start?||education
+kommune|n|en|市政府；市|municipality, local council|kommunen, kommuner, kommunerne|kʰoˈmuːnə|Stress on -mu-.|Københavns Kommune; kontakte kommunen|Du skal kontakte {kommunen} om dine sygedagpenge.|你需要就病假补贴联系市政府。|You need to contact the municipality about your sickness benefit.||public-services
+borgerservice|n|en|市民服务中心|Citizen Service (municipal office)|borgerservicen|ˈbɒːwɐˌsœːvis|borger is [ˈbɒːwɐ].|bestille tid hos Borgerservice|Du kan få et nyt sundhedskort hos {Borgerservice}.|你可以在市民服务中心办新的医保卡。|You can get a new health card at Citizen Service.||public-services
+CPR-nummer|n|et|个人身份号码|CPR number (personal ID number)|CPR-nummeret, CPR-numre|seːpeˈɛɐ̯ˌnɔmɐ||oplyse sit CPR-nummer|Hvad er dit {CPR-nummer}?|你的 CPR 号码是多少？|What's your CPR number?||public-services
+MitID|n|et|MitID（数字身份）|MitID (digital ID)|MitID'et|ˈmiðˌiːˈdeˀ||logge ind med MitID|Du skal logge ind med {MitID}.|你需要用 MitID 登录。|You have to log in with MitID.||public-services
+e-Boks|n|en|电子信箱（官方邮件）|e-Boks (official digital mailbox)|e-Boksen|ˈeːˌbʌɡ̊s||få post i e-Boks; tjekke sin e-Boks|Du har fået et brev i {e-Boks}.|你的电子信箱里有一封信。|You've got a letter in e-Boks.||public-services
+blanket|n|en|表格|form (to fill in)|blanketten, blanketter, blanketterne|blɑŋˈkʰɛt|Stress on -ket.|udfylde en blanket|Du skal udfylde denne {blanket}.|你需要填写这张表格。|You need to fill in this form.|formal|public-services
+udfylde|v||填写|to fill in|udfylder, udfyldte, udfyldt|ˈuðˌfylˀə|d in -fylde silent.|udfylde en blanket; udfylde et skema|Husk at {udfylde} alle felterne.|记得填写所有栏目。|Remember to fill in all the fields.|formal|public-services
+underskrive|v||签名|to sign|underskriver, underskrev, underskrevet|ˈɔnɐˌskʁiːˀvə||underskrive kontrakten|Du skal {underskrive} lejekontrakten.|你需要签租房合同。|You need to sign the tenancy agreement.|formal|housing,public-services
+kontrakt|n|en|合同|contract|kontrakten, kontrakter, kontrakterne|kʰʌnˈtʁɑɡd|Stress on -trakt.|skrive under på en kontrakt; lejekontrakt|Læs {kontrakten} grundigt, før du skriver under.|签字前仔细阅读合同。|Read the contract carefully before you sign.||work,housing
+adresse|n|en|地址|address|adressen, adresser, adresserne|aˈdʁasə|Stress on -dres-.|skifte adresse; min nye adresse|Husk at melde din nye {adresse} til kommunen.|记得向市政府登记你的新地址。|Remember to register your new address with the municipality.||public-services,housing
+besked|n|en|消息；通知|message|beskeden, beskeder, beskederne|beˈskeðˀ|Stress on -sked; soft d.|sende en besked; give besked|Giv mig {besked}, når du er hjemme.|你到家后告诉我一声。|Let me know when you're home.||daily-life
+oplysning|n|en|信息|piece of information|oplysningen, oplysninger, oplysningerne|ˈʌbˌlyˀsneŋ||personlige oplysninger|Du skal give dine personlige {oplysninger}.|你需要提供个人信息。|You have to provide your personal information.|formal|public-services
+regel|n|en|规定；规则|rule|reglen, regler, reglerne|ˈʁɛjˀl̩|eg is [ɛj].|følge reglerne; som regel|Hvad er {reglerne} for affaldssortering?|垃圾分类的规定是什么？|What are the rules for sorting rubbish?||public-services
+som regel|phr||通常|as a rule, usually|(fixed expression)|sʌm ˈʁɛjˀl̩||som regel|{Som} {regel} spiser vi klokken seks.|我们通常六点吃饭。|We usually eat at six.||time,discourse
+tilladt|adj||允许的|allowed|tilladt, tilladte|ˈteˌlat|d silent.|det er tilladt; ikke tilladt|Det er ikke {tilladt} at ryge her.|这里不允许吸烟。|Smoking is not allowed here.||public-services
+forbudt|adj||禁止的|forbidden, prohibited|forbudt, forbudte|fɒˈbuðˀt|Stress on -bud-.|det er forbudt at|Det er {forbudt} at cykle på fortovet.|禁止在人行道上骑车。|It's forbidden to cycle on the pavement.||public-services,transport
+måtte|v||可以；必须|may, be allowed; must|må, måtte, måttet|ˈmʌdə|Present må [ˈmɔˀ].|må jeg ...?; man må ikke|{Må} jeg sætte mig her?|我可以坐这里吗？|May I sit here?||daily-life
+skulle|v||要；应该；将要|shall, have to, be going to|skal, skulle, skullet|ˈskulə|Present skal [ˈskal]; often reduced to [sɡ̊a].|skal til; skal have|Hvor {skal} du hen?|你要去哪儿？|Where are you off to?||daily-life
+kunne|v||能；会|can, be able to|kan, kunne, kunnet|ˈkʰunə|Present kan [ˈkʰan].|kunne lide; kan godt|Jeg {kan} ikke komme i morgen.|我明天来不了。|I can't come tomorrow.||daily-life
+kunne lide|v||喜欢|to like|kan lide, kunne lide, kunnet lide|ˈkʰunə ˈliː|lide is [ˈliː]: d silent.|kan lide at; kan godt lide|Jeg {kan} godt {lide} at bo i København.|我挺喜欢住在哥本哈根。|I quite like living in Copenhagen.||emotions
+ville|v||想要；将会|will, want to|vil, ville, villet|ˈvilə|Present vil [ˈvel].|vil gerne; vil have|Hvad {vil} du gerne have?|你想要什么？|What would you like?||daily-life
+burde|v||应该|ought to, should|bør, burde, burdet|ˈbuɐ̯də|Present bør [ˈbœɐ̯].|du burde; man bør|Du {burde} gå til lægen.|你应该去看医生。|You ought to see a doctor.||health,argumentation
+turde|v||敢|to dare|tør, turde, turdet|ˈtuɐ̯də|Present tør [ˈtøɐ̯].|tør ikke; turde sige noget|Jeg {tør} ikke tale dansk med fremmede.|我不敢和陌生人说丹麦语。|I don't dare speak Danish with strangers.||emotions
+gide|v||有兴致做；懒得（否定）|can be bothered to|gider, gad, gidet|ˈɡiːðə|Mostly negative: jeg gider ikke.|gider ikke; gider du ...?|Jeg {gider} ikke lave mad i aften.|我今晚懒得做饭。|I can't be bothered to cook tonight.|spoken|daily-life
+nå#2|interj||哦；好吧（话语标记）|well, oh (discourse marker)|(invariable)|ˈnɔ|Very frequent in speech; tone carries meaning.|nå!; nå, men ...; nå ja|{Nå}, men så ses vi i morgen.|好吧，那我们明天见。|Well then, see you tomorrow.|spoken|particle,discourse
+okay|interj||好的|okay|(invariable)|ɔwˈkʰɛj||okay, det gør vi|{Okay}, jeg ringer til dig senere.|好的，我晚点给你打电话。|Okay, I'll call you later.|spoken|discourse
+tak for sidst|phr||上次谢谢款待|thanks for last time|(fixed expression)|ˈtak fɒ ˈsisd|Said when meeting someone you last saw socially.|tak for sidst; i lige måde|{Tak} {for} {sidst}! Det var en dejlig aften.|谢谢上次的款待！那是个愉快的晚上。|Thanks for last time! It was a lovely evening.||culture,social
+velbekomme|interj||（饭后）不客气；请慢用|you're welcome (after a meal)|(invariable)|ˈvɛlbeˌkʰʌmˀə|Answer to 'Tak for mad'.|tak for mad – velbekomme|Tak for mad! – {Velbekomme}!|谢谢款待！——不客气！|Thanks for the meal! – You're welcome!||culture,food
+i lige måde|phr||你也一样|same to you|(fixed expression)|i ˈliːə ˈmɔːðə|Soft d in måde.|god weekend – i lige måde|God weekend! – Tak, {i} {lige} {måde}!|周末愉快！——谢谢，你也是！|Have a good weekend! – Thanks, same to you!||culture,social
+god bedring|phr||早日康复|get well soon|(fixed expression)|ɡoð ˈbeðʁeŋ|Soft d in both words.|god bedring!|Jeg har hørt, du er syg. {God} {bedring}!|听说你病了，祝你早日康复！|I heard you're ill. Get well soon!||health,social
+tillykke|interj||恭喜|congratulations|(invariable)|teˈløɡ̊ə|Stress on -lyk-; y is [ø].|tillykke med fødselsdagen; tillykke med jobbet|{Tillykke} med det nye job!|恭喜你找到新工作！|Congratulations on the new job!||social,culture
+hyggeligt at møde dig|phr||很高兴认识你|nice to meet you|(fixed expression)|ˈhykəlit ʌ ˈmøːðə dɑj||hyggeligt at møde dig|Hej, jeg hedder Sylvia. – {Hyggeligt} at møde dig!|你好，我叫 Sylvia。——很高兴认识你！|Hi, I'm Sylvia. – Nice to meet you!||social
+det gør ikke noget|phr||没关系|it doesn't matter, no problem|(fixed expression)|de ɡœɐ̯ ˈeɡ̊ə ˈnoːəð|noget is [ˈnoːəð].|det gør ikke noget|Undskyld! – {Det} {gør} {ikke} {noget}.|对不起！——没关系。|Sorry! – It doesn't matter.|spoken|social
+det er lige meget|phr||无所谓|it doesn't matter, whatever|(fixed expression)|de ɛ ˈliːə ˈmɑːəð|meget is [ˈmɑːəð].|det er lige meget for mig|Kaffe eller te? – {Det} {er} {lige} {meget}.|咖啡还是茶？——都行。|Coffee or tea? – I don't mind.|spoken|social
+undskyld mig|phr||打扰一下；借过|excuse me|(fixed expression)|ˈɔnˌskyl mɑj||undskyld mig, må jeg komme forbi?|{Undskyld} {mig}, er det her sædet ledigt?|打扰一下，这个座位有人吗？|Excuse me, is this seat free?||social
+selv tak|phr||不客气（回应道谢）|you're welcome|(fixed expression)|ˈsɛl ˈtak|l in selv often dropped.|tak – selv tak|Tak for hjælpen! – {Selv} {tak}!|谢谢帮忙！——不客气！|Thanks for the help! – You're welcome!||social
+ingen årsag|phr||不客气|don't mention it|(fixed expression)|ˈeŋən ˈɒːˌsæːˀ|g silent in årsag.|tak – ingen årsag|Tusind tak! – {Ingen} {årsag}.|非常感谢！——不客气。|Thanks a lot! – Don't mention it.||social

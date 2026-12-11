@@ -1,0 +1,27 @@
+# A2 top-up
+skilt#2|n|et|标志；牌子|sign|skiltet, skilte, skiltene|ˈskelˀt|i is [e].|følge skiltene; et skilt med|Følg {skiltene} mod Lufthavnen.|跟着去机场的指示牌走。|Follow the signs for the Airport.||transport
+indgang|n|en|入口|entrance|indgangen, indgange, indgangene|ˈenˌɡɑŋˀ|d silent.|ved indgangen; hovedindgang|Vi mødes ved {indgangen}.|我们在入口见。|Let's meet at the entrance.||daily-life
+udgang|n|en|出口|exit|udgangen, udgange, udgangene|ˈuðˌɡɑŋˀ||nødudgang; udgang mod|Tag {udgangen} mod Kongens Nytorv.|从去 Kongens Nytorv 的出口出去。|Take the exit towards Kongens Nytorv.||transport
+bord|n|et|桌子|table|bordet, borde, bordene|ˈboɐ̯ˀ|d silent.|bestille bord; ved bordet|Vi har bestilt {bord} til klokken syv.|我们订了七点的桌。|We've booked a table for seven.||food
+tjener|n|en|服务员|waiter|tjeneren, tjenere, tjenerne|ˈtjeːnɐ||kalde på tjeneren|Kan du kalde på {tjeneren}?|你能叫一下服务员吗？|Can you call the waiter?||food
+menukort|n|et|菜单|menu|menukortet, menukort|meˈnyˌkʰɒːt|u in menu is [y].|kigge på menukortet|Må vi se {menukortet}?|我们可以看看菜单吗？|Could we see the menu?||food
+drikkepenge|n|pl|小费|tip|drikkepengene (plural only)|ˈdʁeɡ̊əˌpʰɛŋə||give drikkepenge|Man giver ikke så tit {drikkepenge} i Danmark.|在丹麦不常给小费。|People don't often tip in Denmark.||food,culture
+levere|v||送货；交付|to deliver|leverer, leverede, leveret|leˈveːˀɐ|Stress on -ve-.|levere en pakke; få leveret|Pakken bliver {leveret} i morgen.|包裹明天送到。|The parcel will be delivered tomorrow.||shopping
+bestilling|n|en|订单；预订|order; booking|bestillingen, bestillinger, bestillingerne|beˈsdeleŋ||afgive en bestilling|Din {bestilling} er bekræftet.|您的订单已确认。|Your order has been confirmed.||shopping
+bekræfte|v||确认|to confirm|bekræfter, bekræftede, bekræftet|beˈkʰʁafdə|æ is [a] after r.|bekræfte en aftale|Kan du {bekræfte} tiden?|你能确认一下时间吗？|Can you confirm the time?|formal|daily-life
+anmelde|v||报告；报案；评论|to report; to review|anmelder, anmeldte, anmeldt|ˈanˌmɛlˀə|ld is [l].|anmelde et tyveri|Jeg har {anmeldt} tyveriet til politiet.|我已经向警察报了盗窃案。|I've reported the theft to the police.|formal|public-services
+stjæle|v||偷|to steal|stjæler, stjal, stjålet|ˈsdjɛːlə||få stjålet noget|Min cykel er blevet {stjålet}.|我的自行车被偷了。|My bike has been stolen.||daily-life
+tyveri|n|et|盗窃|theft|tyveriet, tyverier, tyverierne|tʰyvəˈʁiˀ|Stress on -ri.|anmelde et tyveri; cykeltyveri|Cykel{tyveri} er et stort problem i København.|自行车被盗在哥本哈根是个大问题。|Bike theft is a big problem in Copenhagen.||society
+forsikring|n|en|保险|insurance|forsikringen, forsikringer, forsikringerne|fɒˈseɡ̊ʁeŋ||tegne en forsikring; indboforsikring|Har du en {forsikring}, der dækker cyklen?|你有保自行车的保险吗？|Do you have insurance that covers the bike?||economy,housing
+bank|n|en|银行|bank|banken, banker, bankerne|ˈbɑŋˀk||i banken; bankkonto|Jeg skal ned i {banken}.|我要去一趟银行。|I need to go to the bank.||economy
+hæve|v||取（钱）；提高|to withdraw (money); to raise|hæver, hævede, hævet|ˈhɛːvə||hæve penge; hæve prisen|Hvor kan jeg {hæve} penge?|我在哪儿可以取钱？|Where can I withdraw money?||economy
+indsætte|v||存入|to deposit|indsætter, indsatte, indsat|ˈenˌsɛdə|d silent.|indsætte penge på en konto|Lønnen bliver {indsat} på din konto.|工资会存入你的账户。|Your salary is paid into your account.|formal|economy
+overføre|v||转账|to transfer|overfører, overførte, overført|ˈɒwɐˌføːˀɐ||overføre penge til|Jeg {overfører} pengene i aften.|我今晚把钱转过去。|I'll transfer the money tonight.||economy
+undervejs|adv||途中；在过程中|on the way; along the way|(invariable)|ˈɔnɐˌvɑjˀs||undervejs til; lære undervejs|Vi køber kaffe {undervejs}.|我们路上买咖啡。|We'll buy coffee on the way.||travel
+derhjemme|adv||在家里|at home|(invariable)|dæɐ̯ˈjɛmə|hj is [j].|blive derhjemme; føle sig derhjemme|Jeg arbejder {derhjemme} om fredagen.|我周五在家工作。|I work from home on Fridays.||housing,work
+udenfor|adv||在外面|outside|(invariable)|ˈuːðn̩ˌfɒ|Soft d.|udenfor døren; vente udenfor|Jeg venter {udenfor}.|我在外面等。|I'll wait outside.||daily-life
+indenfor|adv||在里面|inside|(invariable)|ˈenənˌfɒ|d silent.|kom indenfor; blive indenfor|Kom {indenfor}, det er koldt.|进来吧，外面冷。|Come inside, it's cold.||daily-life
+ovenpå|adv||在楼上|upstairs|(invariable)|ˈɒwənˌpʰɔ||bo ovenpå|Naboen {ovenpå} spiller høj musik.|楼上的邻居放音乐很大声。|The neighbour upstairs plays loud music.||housing
+nedenunder|adv||在楼下|downstairs|(invariable)|ˈneːðn̩ˌɔnɐ|Soft d.|bo nedenunder|Familien {nedenunder} har lige fået en baby.|楼下那家人刚生了个宝宝。|The family downstairs has just had a baby.||housing
+pakkeshop|n|en|取件点|parcel shop|pakkeshoppen, pakkeshops|ˈpʰaɡ̊əˌɕʌb|sh as in English.|hente i pakkeshoppen|Din pakke ligger klar i {pakkeshoppen}.|你的包裹已在取件点等候领取。|Your parcel is ready at the parcel shop.||shopping
+vaskekælder|n|en|（公寓楼）洗衣房|laundry room (in the basement)|vaskekælderen, vaskekældre|ˈvaskəˌkʰɛlɐ|d silent.|booke tid i vaskekælderen|Man skal booke tid i {vaskekælderen}.|洗衣房需要预约时间。|You have to book a time in the laundry room.||housing

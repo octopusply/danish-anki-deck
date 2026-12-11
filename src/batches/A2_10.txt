@@ -1,0 +1,64 @@
+# A2 everyday nouns, technology, time, misc
+hverdag|n|en|工作日；日常|weekday; everyday life|hverdagen, hverdage, hverdagene|ˈvæɐ̯ˌdæːˀ|h silent; g silent.|på hverdage; i hverdagen|Butikken har åbent til 20 på {hverdage}.|这家店工作日营业到晚上八点。|The shop is open until 8 pm on weekdays.||time
+døgn|n|et|一昼夜（24小时）|24 hours, day and night|døgnet, døgn, døgnene|ˈdʌjˀn|øg is [ʌj].|hele døgnet; døgnåben|Butikken har åbent hele {døgnet}.|这家店24小时营业。|The shop is open 24 hours a day.||time
+time|n|en|小时；课时|hour; lesson|timen, timer, timerne|ˈtʰiːmə|Also means a class/lesson.|en halv time; i timen|Det tager en {time} at køre til Roskilde.|开车去罗斯基勒要一个小时。|It takes an hour to drive to Roskilde.||time
+kalender|n|en|日历|calendar|kalenderen, kalendere, kalenderne|kʰaˈlɛnˀdɐ|Stress on -len-.|skrive i kalenderen|Jeg skriver det i min {kalender}.|我把它记在日历上。|I'll put it in my calendar.||time,work
+fremtid|n|en|未来|future|fremtiden|ˈfʁɑmˌtiðˀ|e is [ɑ] after r.|i fremtiden; planer for fremtiden|Hvad er dine planer for {fremtiden}?|你对未来有什么计划？|What are your plans for the future?||time
+fortid|n|en|过去|past|fortiden|ˈfɒːˌtiðˀ||i fortiden|Det hører {fortiden} til.|那是过去的事了。|That belongs to the past.||time
+øjeblik|n|et|片刻；时刻|moment|øjeblikket, øjeblikke, øjeblikkene|ˈʌjəˌblek|ø is [ʌ]; i is [e].|i øjeblikket (= at the moment)|Han er ikke her i {øjeblikket}.|他现在不在。|He's not here at the moment.||time
+gang|n|en|次；走廊|time (occasion); corridor|gangen, gange, gangene|ˈɡɑŋˀ||første gang; en gang til; nede ad gangen|Det er første {gang}, jeg er i Danmark.|这是我第一次来丹麦。|It's my first time in Denmark.||time
+mobil|n|en|手机|mobile phone|mobilen, mobiler, mobilerne|moˈbiːˀl|Stress on -bil.|på mobilen; mobilnummer|Send det til min {mobil}.|发到我手机上。|Send it to my mobile.||technology
+oplader|n|en|充电器|charger|opladeren, opladere, opladerne|ˈʌbˌlæːˀðɐ|Soft d.|låne en oplader|Har du en {oplader} til iPhone?|你有 iPhone 充电器吗？|Do you have an iPhone charger?||technology
+internet|n|et|互联网|internet|internettet|ˈentɐˌnɛt||på internettet; trådløst internet|Vi har ikke noget {internet} i lejligheden endnu.|我们公寓里还没有网。|We don't have internet in the flat yet.||technology,housing
+kode|n|en|密码；代码|code, password|koden, koder, koderne|ˈkʰoːðə|Soft d.|adgangskode; skifte kode|Hvad er {koden} til wifi'en?|wifi 密码是多少？|What's the wifi password?||technology
+app|n|en|应用程序|app|appen, apps, appsene|ˈab||downloade en app|Du kan købe billet i {appen}.|你可以在应用里买票。|You can buy a ticket in the app.||technology
+hjemmeside|n|en|网站|website|hjemmesiden, hjemmesider, hjemmesiderne|ˈjɛməˌsiːðə|hj is [j].|på hjemmesiden|Du kan finde åbningstiderne på {hjemmesiden}.|你可以在网站上找到营业时间。|You can find the opening hours on the website.||technology
+sms|n|en|短信|text message|sms'en, sms'er|ɛsɛmˈɛs|Said as letters.|sende en sms|Jeg sender en {sms}, når jeg er der.|我到了给你发短信。|I'll text when I'm there.||technology
+skærm|n|en|屏幕|screen|skærmen, skærme, skærmene|ˈskæɐ̯ˀm||på skærmen; skærmtid|Jeg kigger for meget på {skærmen}.|我看屏幕太多了。|I look at screens too much.||technology
+batteri|n|et|电池|battery|batteriet, batterier, batterierne|batəˈʁiˀ|Stress on -ri.|batteriet er fladt|Mit {batteri} er næsten fladt.|我的电池快没电了。|My battery's almost flat.||technology
+lys#2|n|et|光；灯；蜡烛|light; candle|lyset, lys, lysene|ˈlyːˀs||tænde lys; slukke lyset|Danskere tænder {lys} om vinteren.|丹麦人冬天点蜡烛。|Danes light candles in winter.||culture,housing
+lampe|n|en|灯|lamp|lampen, lamper, lamperne|ˈlɑmbə||tænde lampen|Kan du tænde {lampen}?|你能开一下灯吗？|Can you turn on the lamp?||housing
+taske|n|en|包|bag|tasken, tasker, taskerne|ˈtʰaskə||en sportstaske; håndtaske|Jeg har glemt min {taske} i toget.|我把包忘在火车上了。|I left my bag on the train.||daily-life
+pung|n|en|钱包|wallet, purse|pungen, punge, pungene|ˈpʰɔŋˀ|u is [ɔ].|miste sin pung|Min {pung} er blevet stjålet.|我的钱包被偷了。|My wallet has been stolen.||daily-life
+paraply|n|en|雨伞|umbrella|paraplyen, paraplyer, paraplyerne|pʰɑʁɑˈplyˀ|Stress on -ply.|tage paraply med|{Paraplyer} er ubrugelige i blæsevejr.|雨伞在大风天没用。|Umbrellas are useless in windy weather.||weather
+briller|n|pl|眼镜|glasses|brillerne (plural only)|ˈbʁelɐ|i is [e].|gå med briller; et par briller|Har du set mine {briller}?|你看到我的眼镜了吗？|Have you seen my glasses?||daily-life
+ur|n|et|钟；手表|clock; watch|uret, ure, urene|ˈuɐ̯ˀ||se på uret; armbåndsur|Mit {ur} går fem minutter for langsomt.|我的表慢了五分钟。|My watch is five minutes slow.||time
+brev|n|et|信|letter|brevet, breve, brevene|ˈbʁɛˀw|v is [w].|sende et brev; få et brev|Jeg har fået et {brev} fra Skat.|我收到了税务局的一封信。|I've got a letter from the tax office.||public-services
+avis|n|en|报纸|newspaper|avisen, aviser, aviserne|aˈviˀs|Stress on -vis.|læse avis; i avisen|Jeg læser {avisen} på mobilen.|我在手机上看报纸。|I read the newspaper on my phone.||news
+nyhed|n|en|新闻；消息|news (item)|nyheden, nyheder, nyhederne|ˈnyˌheðˀ|Final d soft.|se nyheder; en god nyhed|Jeg har en god {nyhed}: Jeg har fået jobbet!|我有个好消息：我得到那份工作了！|I've got good news: I got the job!||news
+fjernsyn|n|et|电视|television|fjernsynet, fjernsyn|ˈfjæɐ̯nˌsyˀn||se fjernsyn; i fjernsynet|Hvad er der i {fjernsynet} i aften?|今晚电视上有什么节目？|What's on TV tonight?||news,leisure
+serie|n|en|电视剧；系列|series|serien, serier, serierne|ˈseːʁjə||se en serie; en dansk serie|Jeg ser danske {serier} for at øve lytning.|我看丹麦剧来练听力。|I watch Danish series to practise listening.||leisure,education
+undertekst|n|en|字幕|subtitle|underteksten, undertekster, underteksterne|ˈɔnɐˌtʰɛɡ̊sd||med danske undertekster|Jeg ser film med danske {undertekster}.|我看带丹麦语字幕的电影。|I watch films with Danish subtitles.||leisure,education
+ordbog|n|en|词典|dictionary|ordbogen, ordbøger, ordbøgerne|ˈoɐ̯ˌbɔwˀ||slå op i ordbogen|Jeg bruger {ordbogen} på nettet.|我用网上词典。|I use the online dictionary.||education
+slå op|v||查（词典）|to look up|slår op, slog op, slået op|ˈslɔˀ ˈʌb||slå et ord op|Jeg {slår} alle nye ord {op}.|我查所有生词。|I look up every new word.||education
+sted|n|et|地方|place|stedet, steder, stederne|ˈsdeð|Soft d.|et godt sted; mange steder|Det er et hyggeligt {sted} at spise.|那是个吃饭的好地方。|It's a nice place to eat.||daily-life
+plads|n|en|地方；座位；广场|room, space; seat; square|pladsen, pladser, pladserne|ˈplas|d silent.|der er ikke plads; tage plads|Er der {plads} til en mere?|还能再坐一个人吗？|Is there room for one more?||daily-life
+side|n|en|边；页|side; page|siden, sider, siderne|ˈsiːðə|Soft d.|ved siden af; på den anden side; side 10|Læs side ti til {side} tyve.|读第十页到第二十页。|Read page ten to page twenty.||education
+ved siden af|prep||在…旁边|next to|(fixed expression)|ve ˈsiːðn̩ a||ved siden af hinanden|Hun bor lige {ved} {siden} {af} mig.|她就住在我隔壁。|She lives right next door to me.||housing
+over for|prep||在…对面|opposite|(fixed expression)|ˈɒwɐ fɒ||lige over for|Apoteket ligger {over} {for} stationen.|药店在车站对面。|The pharmacy is opposite the station.||daily-life
+foran|prep||在…前面|in front of|(invariable)|ˈfɒːˌan||foran huset; foran mig i køen|Der står en mand {foran} mig i køen.|排队时我前面站着一个男人。|There's a man in front of me in the queue.||daily-life
+bagved|prep||在…后面|behind|(invariable)|ˈbæːˀʊˌveð|ag is [æːˀʊ].|bagved huset|Cykelparkeringen er {bagved} bygningen.|自行车停车场在楼后面。|The bike parking is behind the building.||daily-life
+mellem|prep||在…之间|between|(invariable)|ˈmɛlˀm̩||mellem klokken to og fire|Jeg er hjemme {mellem} fem og seks.|我五点到六点之间在家。|I'm home between five and six.||daily-life
+blandt|prep||在…当中|among|(invariable)|ˈblanˀt||blandt andet (bl.a.)|Han er populær {blandt} de studerende.|他在学生中很受欢迎。|He's popular among the students.||discourse
+blandt andet|phr||除此之外；包括|among other things|(fixed expression)|blanˀt ˈanəð|Abbreviated bl.a.|blandt andet|Jeg har {blandt} {andet} arbejdet i en butik.|除了别的工作，我还在商店工作过。|Among other things, I've worked in a shop.||discourse
+uden|prep||没有|without|(invariable)|ˈuːðn̩|Soft d.|uden mælk; uden at|Jeg drikker kaffe {uden} mælk.|我喝咖啡不加奶。|I drink coffee without milk.||daily-life
+ifølge|prep||根据|according to|(invariable)|iˈføljə|Stress on -føl-.|ifølge vejrudsigten; ifølge loven|{Ifølge} DMI bliver det regn i morgen.|根据丹麦气象局，明天会下雨。|According to DMI, it'll rain tomorrow.||news,weather
+omkring|prep||大约；在…周围|around, about|(invariable)|ʌmˈkʰʁeŋˀ|Stress on -kring.|omkring klokken fem; rundt omkring|Jeg er hjemme {omkring} klokken seks.|我大约六点到家。|I'll be home around six.||time
+cirka|adv||大约|approximately|(invariable)|ˈsiɐ̯ka|Abbreviated ca.|cirka en time|Det tager {cirka} tyve minutter.|大约需要二十分钟。|It takes about twenty minutes.||time
+mindst|adv||至少；最少|at least; least|(superlative of lidt)|ˈmenˀsd||mindst to gange|Du skal være der {mindst} ti minutter før.|你至少要提前十分钟到。|You need to be there at least ten minutes before.||discourse
+højst|adv||最多|at most|(superlative of høj)|ˈhʌjˀsd||højst en time|Det tager {højst} en halv time.|最多半小时。|It takes half an hour at most.||discourse
+lidt|adv||一点；稍微|a little, a bit|(invariable)|ˈlet|d silent; i is [e].|lidt mere; om lidt|Kan du tale {lidt} langsommere?|你能说慢一点吗？|Can you speak a bit slower?||discourse
+om lidt|phr||一会儿后|in a moment|(fixed expression)|ʌm ˈlet||jeg kommer om lidt|Jeg ringer til dig {om} {lidt}.|我一会儿给你打电话。|I'll call you in a bit.|spoken|time
+meget|adv||很；非常；许多|very; much|(invariable)|ˈmɑːəð|g silent: [ˈmɑːəð] or [ˈmajəð].|meget godt; tusind tak; for meget|Tak, det er {meget} pænt af dig.|谢谢，你太好了。|Thanks, that's very kind of you.||discourse
+nogle|pron||一些|some|(invariable)|ˈnoːn|Usually [ˈnoːn] in speech; careful [ˈnoːlə].|nogle gange; nogle af|{Nogle} af mine kolleger taler kun dansk.|我的一些同事只说丹麦语。|Some of my colleagues only speak Danish.||discourse
+noget|pron||一些；某物|something; some|(invariable)|ˈnoːəð|g silent: [ˈnoːəð].|noget andet; noget at spise|Har du {noget} at spise?|你有什么吃的吗？|Have you got something to eat?||discourse
+nogen|pron||某人；任何人|someone; anyone|(invariable)|ˈnoːən|g silent.|er der nogen?; nogen der ved ...?|Er der {nogen}, der ved, hvor toilettet er?|有人知道洗手间在哪儿吗？|Does anyone know where the toilet is?||discourse
+ingen|pron||没有人；没有|no one; no|intet (neuter)|ˈeŋən|i is [e].|ingen problemer; der er ingen|Der var {ingen} hjemme.|没有人在家。|There was nobody home.||discourse
+ingenting|pron||什么都没有|nothing|(invariable)|ˈeŋənˌtʰeŋˀ||ingenting at lave|Jeg har {ingenting} spist i dag.|我今天什么都没吃。|I haven't eaten anything today.||discourse
+alt|pron||一切|everything|(invariable)|ˈalˀt||alt i alt; alt er fint|Er {alt} i orden?|一切都好吗？|Is everything OK?||discourse
+i orden|phr||没问题；好的|OK, in order|(fixed expression)|i ˈɒɐ̯dn̩|d in orden silent.|det er i orden; alt i orden|Det er helt {i} {orden}.|完全没问题。|That's perfectly fine.||discourse
+hinanden|pron||彼此|each other|(invariable)|hinˈanən|Stress on -an-.|kende hinanden; hjælpe hinanden|Vi har kendt {hinanden} i fem år.|我们认识五年了。|We've known each other for five years.||social
+selv|pron||自己|self; even|(invariable)|ˈsɛlˀ|v silent.|selv om; mig selv; gøre det selv|Jeg har lavet det hele {selv}.|这些都是我自己做的。|I made it all myself.||discourse
+selvom|conj||虽然|even though, although|(invariable)|sɛlˈʌm|v silent.|selvom det regner|{Selvom} det regner, cykler jeg.|虽然下雨，我还是骑车。|Even though it's raining, I'm cycling.||discourse
+om#2|conj||是否|whether, if|(invariable)|ʌm|Used in indirect questions.|jeg ved ikke, om ...|Jeg ved ikke, {om} jeg kan komme.|我不知道我能不能来。|I don't know if I can come.||discourse
+hvor meget|phr||多少|how much|(fixed expression)|vʌ ˈmɑːəð|h silent.|hvor meget koster det?|{Hvor} {meget} koster en kop kaffe?|一杯咖啡多少钱？|How much is a cup of coffee?||shopping

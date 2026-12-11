@@ -1,0 +1,63 @@
+# A2 weather, nature, leisure, travel
+regne|v||下雨|to rain|regner, regnede, regnet|ˈʁɑjnə|eg is [ɑj].|det regner; regne meget|Det har {regnet} hele dagen.|下了一整天雨。|It's been raining all day.||weather
+regn|n|en|雨|rain|regnen|ˈʁɑjˀn|eg is [ɑj].|i regnen; kraftig regn|Jeg cyklede hjem i {regnen}.|我冒雨骑车回家。|I cycled home in the rain.||weather
+sne|v||下雪|to snow|sner, sneede, sneet|ˈsneˀ|Stød.|det sner|Det {sner} sjældent i København.|哥本哈根很少下雪。|It rarely snows in Copenhagen.||weather
+blæse|v||刮风|to blow (wind)|blæser, blæste, blæst|ˈblɛːsə||det blæser|Det {blæser} så meget, at jeg næsten ikke kan cykle.|风大到我几乎骑不了车。|It's so windy I can hardly cycle.||weather,transport
+blæsende|adj||有风的|windy|(invariable)|ˈblɛːsənə|d silent.|blæsende vejr|Det er koldt og {blæsende} i dag.|今天又冷又有风。|It's cold and windy today.||weather
+blæst|n|en|风（大风）|wind|blæsten|ˈblɛːˀsd||i blæsten; meget blæst|Der er meget {blæst} ved vandet.|水边风很大。|It's very windy by the water.||weather
+vind|n|en|风|wind|vinden, vinde, vindene|ˈvenˀ|d silent; i is [e].|modvind; medvind|{Vinden} kommer fra vest i dag.|今天刮西风。|The wind is from the west today.||weather,transport
+skinne|v||照耀|to shine|skinner, skinnede, skinnet|ˈskenə|i is [e].|solen skinner|Når solen {skinner}, er alle udenfor.|出太阳时，所有人都在外面。|When the sun shines, everyone is outside.||weather
+sky|n|en|云|cloud|skyen, skyer, skyerne|ˈskyˀ||mørke skyer|Der er mørke {skyer} over byen.|城市上空有乌云。|There are dark clouds over the city.||weather
+overskyet|adj||多云的|cloudy, overcast|overskyet, overskyede|ˈɒwɐˌskyˀəð||overskyet vejr|I dag bliver det {overskyet} med lidt regn.|今天多云，有小雨。|Today will be cloudy with some rain.||weather
+grad|n|en|度|degree|graden, grader, graderne|ˈɡʁɑðˀ|Soft d.|fem grader; minus to grader|Det er minus tre {grader} i dag.|今天零下三度。|It's minus three degrees today.||weather
+kølig|adj||凉爽的|cool|køligt, kølige|ˈkʰøːli|g silent.|køligt om aftenen|Det bliver {køligt} om aftenen.|晚上会变凉。|It gets cool in the evening.||weather
+mørk|adj||黑暗的；深色的|dark|mørkt, mørke|ˈmœɐ̯k||mørkt om vinteren; mørk blå|Om vinteren er det {mørkt} klokken fire.|冬天四点就天黑了。|In winter it's dark at four o'clock.||weather
+lys|adj||明亮的；浅色的|light, bright|lyst, lyse|ˈlyːˀs||lyst om sommeren; lyse nætter|Om sommeren er det {lyst} til klokken elleve.|夏天到十一点天还亮着。|In summer it's light until eleven.||weather
+fryse|v||冷；冻|to be cold; to freeze|fryser, frøs, frosset|ˈfʁyːsə|Past frøs [ˈfʁœs].|jeg fryser; fryse mad ned|Jeg {fryser}! Kan vi lukke vinduet?|我好冷！能把窗户关上吗？|I'm freezing! Can we close the window?||weather
+vejrudsigt|n|en|天气预报|weather forecast|vejrudsigten, vejrudsigter, vejrudsigterne|ˈvɛɐ̯uðˌseɡd||ifølge vejrudsigten|Ifølge {vejrudsigten} bliver det sol i morgen.|根据天气预报，明天是晴天。|According to the forecast it'll be sunny tomorrow.||weather
+årstid|n|en|季节|season|årstiden, årstider, årstiderne|ˈɒːˌtiðˀ||fire årstider; min yndlingsårstid|Hvilken {årstid} kan du bedst lide?|你最喜欢哪个季节？|Which season do you like best?||weather
+forår|n|et|春天|spring|foråret, forår, forårene|ˈfɒːɒːˀ|Stress on for-.|om foråret; i foråret|Om {foråret} blomstrer kirsebærtræerne.|春天樱花树开花。|In spring the cherry trees blossom.||weather
+efterår|n|et|秋天|autumn|efteråret, efterår, efterårene|ˈɛfdɐˌɒːˀ||om efteråret; efterårsferie|Om {efteråret} falder bladene.|秋天树叶飘落。|In autumn the leaves fall.||weather
+natur|n|en|大自然|nature|naturen|naˈtuɐ̯ˀ|Stress on -tur.|ude i naturen; smuk natur|Vi tager ud i {naturen} i weekenden.|周末我们去大自然里走走。|We're heading out into nature at the weekend.||leisure,environment
+skov|n|en|森林|forest, woods|skoven, skove, skovene|ˈskʌwˀ|v is [w].|gå en tur i skoven|Vi plukker svampe i {skoven}.|我们在树林里采蘑菇。|We pick mushrooms in the woods.||leisure
+hav|n|et|海|sea|havet, have, havene|ˈhɑwˀ|v is [w].|ved havet; bade i havet|Det er koldt at bade i {havet} i maj.|五月在海里游泳很冷。|It's cold swimming in the sea in May.||leisure
+træ|n|et|树；木头|tree; wood|træet, træer, træerne|ˈtʁɛˀ||et højt træ; lavet af træ|Bordet er lavet af {træ}.|桌子是木头做的。|The table is made of wood.||environment
+blomst|n|en|花|flower|blomsten, blomster, blomsterne|ˈblʌmˀsd||købe blomster; en buket blomster|Jeg købte {blomster} til værtinden.|我给女主人买了花。|I bought flowers for the hostess.||culture,social
+dyr#2|n|et|动物|animal|dyret, dyr, dyrene|ˈdyɐ̯ˀ|Same form as the adjective 'dyr' (expensive).|vilde dyr; have dyr|Må man have {dyr} i lejligheden?|公寓里可以养宠物吗？|Are you allowed pets in the flat?||housing,environment
+fugl|n|en|鸟|bird|fuglen, fugle, fuglene|ˈfuːˀl|g silent.|fuglene synger|Jeg vågner, når {fuglene} begynder at synge.|鸟儿开始唱歌时我就醒了。|I wake up when the birds start singing.||environment
+udsigt|n|en|景色；前景|view; prospect|udsigten, udsigter, udsigterne|ˈuðˌseɡd||en flot udsigt; udsigt over|Der er en fantastisk {udsigt} fra tagterrassen.|从屋顶露台看风景很棒。|There's a fantastic view from the roof terrace.||housing,leisure
+rejse|v||旅行|to travel|rejser, rejste, rejst|ˈʁɑjsə|ej is [ɑj].|rejse til; rejse rundt|Jeg vil gerne {rejse} mere i Europa.|我想在欧洲多旅行。|I'd like to travel more in Europe.||travel
+rejse#2|n|en|旅行|journey, trip|rejsen, rejser, rejserne|ˈʁɑjsə||god rejse!; på rejse|Hvordan var {rejsen}?|旅行怎么样？|How was the trip?||travel
+tur|n|en|短途旅行；轮次|trip; turn|turen, ture, turene|ˈtuɐ̯ˀ||tage en tur til; det er din tur|Vi tager en {tur} til Malmø på lørdag.|我们周六去马尔默玩。|We're taking a trip to Malmö on Saturday.||travel
+kuffert|n|en|行李箱|suitcase|kufferten, kufferter, kufferterne|ˈkʰɔfɐt||pakke kufferten|Jeg har ikke pakket {kufferten} endnu.|我还没收拾行李箱。|I haven't packed my suitcase yet.||travel
+pakke#2|v||打包|to pack|pakker, pakkede, pakket|ˈpaɡ̊ə||pakke kufferten; pakke ud|Har du {pakket} til turen?|你为旅行打包好了吗？|Have you packed for the trip?||travel
+pas|n|et|护照|passport|passet, pas, passene|ˈpʰas||vise sit pas; fornye sit pas|Husk dit {pas}!|别忘了你的护照！|Don't forget your passport!||travel,public-services
+udland|n|et|国外|abroad (noun)|udlandet|ˈuðˌlanˀ|d silent.|i udlandet; fra udlandet|Hun har boet i {udlandet} i mange år.|她在国外住了很多年。|She's lived abroad for many years.||travel
+udlænding|n|en|外国人|foreigner|udlændingen, udlændinge, udlændingene|ˈuðˌlɛnˀeŋ||som udlænding|Som {udlænding} kan det være svært at forstå systemet.|作为外国人，可能很难理解这个系统。|As a foreigner, the system can be hard to understand.||society
+land|n|et|国家；乡下|country; countryside|landet, lande, landene|ˈlanˀ|d silent.|på landet; et andet land|Mine forældre bor ude på {landet}.|我父母住在乡下。|My parents live out in the countryside.||society
+sprog|n|et|语言|language|sproget, sprog, sprogene|ˈsbʁɔwˀ|g is [w].|tale flere sprog; modersmål|Hvor mange {sprog} taler du?|你会说几种语言？|How many languages do you speak?||education
+udtale|n|en|发音|pronunciation|udtalen|ˈuðˌtæːˀlə|ud- is [uð].|dansk udtale; øve udtale|Dansk {udtale} er virkelig svær.|丹麦语发音真的很难。|Danish pronunciation is really hard.||education
+udtale#2|v||发音；发表声明|to pronounce; to state|udtaler, udtalte, udtalt|ˈuðˌtæːˀlə||hvordan udtaler man ...?|Hvordan {udtaler} man 'rødgrød med fløde'?|'rødgrød med fløde' 怎么发音？|How do you pronounce 'rødgrød med fløde'?||education
+betyde|v||意思是；意味着|to mean|betyder, betød, betydet|beˈtyːˀðə|Soft d.|hvad betyder ...?; det betyder meget for mig|Hvad {betyder} 'hygge' egentlig?|'hygge' 到底是什么意思？|What does 'hygge' actually mean?||education
+ord|n|et|单词；话|word|ordet, ord, ordene|ˈoɐ̯ˀ|d silent.|et nyt ord; med andre ord|Jeg slår nye {ord} op i ordbogen.|我在词典里查新单词。|I look up new words in the dictionary.||education
+sætning|n|en|句子|sentence|sætningen, sætninger, sætningerne|ˈsɛtneŋ||en lang sætning|Kan du gentage den sidste {sætning}?|你能重复一下最后一句吗？|Can you repeat the last sentence?||education
+gentage|v||重复|to repeat|gentager, gentog, gentaget|ˈɡɛnˌtʰæːˀ|g in -tage silent.|gentage et spørgsmål|Undskyld, kan du {gentage} det?|对不起，你能重复一遍吗？|Sorry, could you repeat that?||education
+oversætte|v||翻译|to translate|oversætter, oversatte, oversat|ˈɒwɐˌsɛdə||oversætte fra dansk til engelsk|Kan du {oversætte} brevet for mig?|你能帮我翻译这封信吗？|Can you translate the letter for me?||education
+fritidsinteresse|n|en|业余爱好|hobby, leisure interest|fritidsinteressen, fritidsinteresser|ˈfʁitiðsentʁəˌɛsə||have mange fritidsinteresser|Hvad er dine {fritidsinteresser}?|你有什么业余爱好？|What are your hobbies?||leisure
+hobby|n|en|爱好|hobby|hobbyen, hobbyer, hobbyerne|ˈhʌbi||min hobby er ...|Min {hobby} er at fotografere.|我的爱好是摄影。|My hobby is photography.||leisure
+koncert|n|en|音乐会|concert|koncerten, koncerter, koncerterne|kʰʌnˈsæɐ̯t|Stress on -cert.|gå til koncert|Vi skal til {koncert} i Vega på fredag.|我们周五去 Vega 听音乐会。|We're going to a concert at Vega on Friday.||leisure,culture
+biograf|n|en|电影院|cinema|biografen, biografer, biograferne|bioˈɡʁɑːˀf|Stress on -graf.|gå i biografen|Skal vi gå i {biografen} i aften?|我们今晚去看电影好吗？|Shall we go to the cinema tonight?||leisure
+forestilling|n|en|演出|performance, show|forestillingen, forestillinger, forestillingerne|ˈfɒːəˌsdeleŋ||se en forestilling; teaterforestilling|{Forestillingen} begynder klokken 20.|演出八点开始。|The performance starts at 8 pm.||leisure,culture
+museum|n|et|博物馆|museum|museet, museer, museerne|muˈseːˀum|Stress on -se-; definite museet.|gå på museum|Vi var på {museum} i søndags.|上周日我们去了博物馆。|We went to a museum last Sunday.||leisure,culture
+udstilling|n|en|展览|exhibition|udstillingen, udstillinger, udstillingerne|ˈuðˌsdeleŋ||se en udstilling|Der er en ny {udstilling} på Louisiana.|Louisiana 美术馆有一个新展览。|There's a new exhibition at Louisiana.||leisure,culture
+julefrokost|n|en|圣诞午宴|Christmas party (company or family)|julefrokosten, julefrokoster|ˈjuːləˌfʁokʰʌsd||firmaets julefrokost|Vi skal til {julefrokost} med arbejdet på fredag.|我们周五参加公司的圣诞午宴。|We're going to the work Christmas party on Friday.||culture,work
+påske|n|en|复活节|Easter|påsken|ˈpʰɔːskə||holde påske; i påsken|Vi tager til Sverige i {påsken}.|复活节我们去瑞典。|We're going to Sweden at Easter.||culture
+nytår|n|et|新年|New Year|nytåret|ˈnyˌtʰɒːˀ||godt nytår; nytårsaften|Godt {nytår}!|新年快乐！|Happy New Year!||culture
+fødselsdagsgave|n|en|生日礼物|birthday present|fødselsdagsgaven, fødselsdagsgaver|ˈføːsl̩sdæːsˌɡæːvə||købe en fødselsdagsgave|Jeg mangler en {fødselsdagsgave} til min mor.|我还缺一份给妈妈的生日礼物。|I still need a birthday present for my mum.||culture
+spil|n|et|游戏；比赛|game; play|spillet, spil, spillene|ˈsbel||spille et spil; brætspil|Skal vi spille et {spil}?|我们玩个游戏好吗？|Shall we play a game?||leisure
+male|v||画（油画）；粉刷|to paint|maler, malede, malet|ˈmæːlə||male et billede; male væggen|Vi skal {male} stuen i weekenden.|我们周末要粉刷客厅。|We're painting the living room at the weekend.||leisure,housing
+fotografere|v||拍照|to take photos|fotograferer, fotograferede, fotograferet|fotoɡʁɑˈfeːˀɐ|Stress on -fe-.|fotografere naturen|Hun elsker at {fotografere} gamle bygninger.|她喜欢拍老建筑。|She loves photographing old buildings.||leisure
+dyrke|v||从事（运动）；种植|to do (sport); to grow|dyrker, dyrkede, dyrket|ˈdyɐ̯kə||dyrke sport; dyrke grøntsager|Jeg {dyrker} yoga to gange om ugen.|我每周练两次瑜伽。|I do yoga twice a week.||leisure
+motion|n|en|运动；锻炼|exercise|motionen|moˈɕoːˀn|ti is [ɕ].|få motion; dyrke motion|Det er vigtigt at få nok {motion}.|获得足够的运动很重要。|It's important to get enough exercise.||health,leisure
+fitnesscenter|n|et|健身房|gym|fitnesscenteret, fitnesscentre|ˈfitnəsˌsɛnˀdɐ||gå i fitnesscenter|Jeg går i {fitnesscenter} efter arbejde.|我下班后去健身房。|I go to the gym after work.||leisure,health
+svømmehal|n|en|室内游泳馆|swimming pool (indoor)|svømmehallen, svømmehaller|ˈsvœməˌhalˀ||gå i svømmehallen|{Svømmehallen} er lukket om mandagen.|游泳馆周一关门。|The swimming pool is closed on Mondays.||leisure

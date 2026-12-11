@@ -1,0 +1,79 @@
+# A2 time, frequency, connectors, small words
+efterhånden|adv||渐渐地；现在已经|gradually; by now|(invariable)|efdɐˈhʌnˀ|d silent; stress on -hån-.|efterhånden som|Jeg forstår {efterhånden} mere og mere dansk.|我渐渐能听懂越来越多的丹麦语。|I'm gradually understanding more and more Danish.||discourse
+snart|adv||很快|soon|(invariable)|ˈsnɑːˀt||snart; så snart som; vi ses snart|Toget kommer {snart}.|火车很快就到。|The train's coming soon.||time
+lige|adv||刚刚；正好；就|just; exactly; (softener)|(invariable)|ˈliːə|g silent. Very common softener: 'Kan du lige ...?'|lige nu; lige ved siden af; kan du lige ...|Kan du {lige} hjælpe mig et øjeblik?|你能帮我一下吗？|Could you just help me for a moment?|spoken|particle,discourse
+lige nu|phr||现在；此刻|right now|(fixed expression)|ˈliːə ˈnu||lige nu har jeg travlt|Jeg kan ikke tale {lige} {nu}.|我现在不方便说话。|I can't talk right now.|spoken|time
+endnu|adv||还；仍然；更|yet; still; even|(invariable)|ˈenu|d silent: [ˈenu].|ikke endnu; endnu bedre|Jeg har ikke fået svar {endnu}.|我还没收到回复。|I haven't had a reply yet.||time
+stadig|adv||仍然|still|(invariable)|ˈsdæːði|Soft d; g silent.|stadig ikke; stadig væk|Bor du {stadig} på Amager?|你还住在 Amager 吗？|Do you still live on Amager?||time
+allerede|adv||已经|already|(invariable)|aləˈʁeːðə|Stress on -re-.|allerede nu; er du allerede færdig?|Er du {allerede} færdig?|你已经做完了？|Are you finished already?||time
+aldrig|adv||从不|never|(invariable)|ˈaldʁi|g silent.|aldrig før; næsten aldrig|Jeg har {aldrig} været i Skagen.|我从没去过斯卡恩。|I've never been to Skagen.||time
+tit|adv||经常|often|(invariable)|ˈtit||tit og ofte; ret tit|Vi ses ikke så {tit} mere.|我们不常见面了。|We don't see each other so often any more.|spoken|time
+somme tider|adv||有时|sometimes|(invariable)|ˈsʌmə ˌtiːðɐ||somme tider; nogle gange|{Somme} {tider} cykler jeg, og somme tider tager jeg toget.|有时我骑车，有时我坐火车。|Sometimes I cycle and sometimes I take the train.||time
+nogle gange|adv||有时候|sometimes|(invariable)|ˈnoːn ˈɡɑŋə|nogle is [ˈnoːn].|nogle gange; mange gange|{Nogle} {gange} er det svært at forstå jyder.|有时候很难听懂日德兰人说话。|Sometimes it's hard to understand people from Jutland.|spoken|time,culture
+sjældent|adv||很少|rarely|(invariable)|ˈɕɛlənˀt|sj is [ɕ]; d silent.|meget sjældent|Det sner {sjældent} i København.|哥本哈根很少下雪。|It rarely snows in Copenhagen.||time
+af og til|adv||偶尔|now and then|(fixed expression)|ˈɑw ʌ ˈtel|og reduced to [ʌ].|af og til|Vi spiser ude {af} {og} {til}.|我们偶尔在外面吃饭。|We eat out now and then.||time
+hver|pron||每个|every, each|hvert (neuter)|ˈvæɐ̯ˀ|h silent.|hver dag; hvert år; hver anden uge|Jeg har dansk {hver} tirsdag.|我每周二上丹麦语课。|I have Danish every Tuesday.||time
+i weekenden|adv||周末|at the weekend|(invariable)|i ˈwiːˌkʰɛnˀn̩|English-style w.|i weekenden; hele weekenden|Skal du noget {i} {weekenden}?|你周末有安排吗？|Are you doing anything at the weekend?||time
+om morgenen|phr||每天早上|in the morning(s)|(fixed expression)|ʌm ˈmɒːɒnn̩||om morgenen; om aftenen|Jeg drikker kaffe {om} {morgenen}.|我早上喝咖啡。|I drink coffee in the morning.||time
+for ... siden|phr||…之前|... ago|(for X siden)|fɒ ... ˈsiːðn̩|siden is [ˈsiːðn̩].|for to år siden; for længe siden|Jeg kom til Danmark {for} to år {siden}.|我两年前来到丹麦。|I came to Denmark two years ago.||time
+om|prep||在…之后（将来）；关于|in (future time); about|(invariable)|ʌm|Usually unstressed [ʌm].|om en time; om en uge; snakke om|Bussen kommer {om} fem minutter.|公交车五分钟后到。|The bus comes in five minutes.||time
+siden|conj||自从|since|(invariable)|ˈsiːðn̩|Soft d.|siden i går; lige siden|Jeg har boet her, {siden} jeg var studerende.|我当学生时就住在这里了。|I've lived here since I was a student.||time
+indtil|prep||直到|until|(invariable)|ˈenˌtel|d silent.|indtil videre; indtil klokken fem|Butikken har åbent {indtil} klokken 22.|这家店开到晚上十点。|The shop is open until 10 pm.||time
+mens|conj||当…时|while|(invariable)|ˈmɛns||mens jeg venter|Jeg hører podcast, {mens} jeg cykler.|我骑车时听播客。|I listen to podcasts while I cycle.||time
+før|conj||在…之前|before|(invariable)|ˈføɐ̯||før jeg går; lige før|Ring til mig, {før} du kommer.|你来之前给我打电话。|Call me before you come.||time
+da|conj||当…时（过去）；既然|when (past); since|(invariable)|ˈdæː|da for a single past event, når for repeated or future.|da jeg var barn; da jeg kom hjem|{Da} jeg kom til Danmark, kunne jeg ikke et ord dansk.|我来丹麦时一个丹麦语单词都不会。|When I came to Denmark, I didn't know a word of Danish.||discourse
+når|conj||当…时（反复或将来）|when (repeated or future)|(invariable)|ˈnɒː|når for repeated or future events.|når jeg har tid; hver gang når|{Når} det regner, tager jeg bussen.|下雨时我坐公交车。|When it rains, I take the bus.||discourse
+derfor|adv||所以|therefore, that's why|(invariable)|ˈdæɐ̯ˌfɒ||og derfor; derfor er det|Det regnede. {Derfor} tog vi bussen.|下雨了，所以我们坐了公交车。|It was raining. That's why we took the bus.||discourse
+så|adv||然后；所以；那么|then; so|(invariable)|ˈsʌ|Unstressed [sʌ]; triggers inversion: Så går vi.|så går vi; og så|Først handler vi, og {så} laver vi mad.|我们先买东西，然后做饭。|First we shop, and then we cook.||discourse
+både ... og|conj||既…又|both ... and|(fixed expression)|ˈbɔːðə ... ʌ|og is [ʌ].|både og|Hun taler {både} dansk {og} engelsk.|她既会说丹麦语又会说英语。|She speaks both Danish and English.||discourse
+enten ... eller|conj||要么…要么|either ... or|(fixed expression)|ˈɛnˀdn̩ ... ˈɛlɐ||enten eller|Vi kan {enten} tage toget {eller} bussen.|我们可以坐火车或者公交车。|We can take either the train or the bus.||discourse
+hverken ... eller|conj||既不…也不|neither ... nor|(fixed expression)|ˈvæɐ̯kn̩ ... ˈɛlɐ|h silent.|hverken eller|Jeg drikker {hverken} kaffe {eller} te.|我既不喝咖啡也不喝茶。|I drink neither coffee nor tea.||discourse
+heller ikke|adv||也不|not either, neither|(fixed expression)|ˈhɛlɐ ˈeɡ̊ə||mig heller ikke|Jeg forstod det ikke. – Det gjorde jeg {heller} {ikke}.|我没听懂。——我也没有。|I didn't understand it. – Neither did I.||discourse
+jo|adv||（众所周知）嘛；不是吗|you know, after all (shared knowledge)|(invariable)|ˈjo|Unstressed particle; also 'yes' to a negative question.|det er jo ...; jo, det gør jeg|Det er {jo} weekend, så vi kan sove længe.|毕竟是周末嘛，我们可以睡懒觉。|It's the weekend, after all, so we can sleep in.|spoken|particle,discourse
+da#2|adv||（加强语气）嘛；当然|surely, really (emphasis)|(invariable)|ˈda|Unstressed particle: 'Det er da fint!'|det er da klart; kom da!|Det er {da} en god idé!|这当然是个好主意！|That's a good idea, surely!|spoken|particle,discourse
+vel|adv||吧（寻求认同）|I suppose; ... isn't it?|(invariable)|ˈvɛl|Unstressed; asks for agreement.|det er vel ok; du kommer vel?|Du kommer {vel} til festen?|你会来参加派对的吧？|You're coming to the party, aren't you?|spoken|particle,discourse
+bare|adv||只是；就（随意）|just, only; (go ahead)|(invariable)|ˈbɑːɑ|Very common: 'Bare kom!'|bare rolig; bare spørg|Du kan {bare} spørge, hvis der er noget.|有什么问题尽管问。|Just ask if there's anything.|spoken|particle,discourse
+godt|adv||好地；（加强）|well; (softener in 'jeg vil godt')|(invariable)|ˈɡʌt|d silent.|have det godt; jeg vil godt ...; godt nok|Jeg vil {godt} have en kop kaffe.|我想要一杯咖啡。|I'd like a cup of coffee.||particle,discourse
+gerne|adv||乐意；希望|gladly, willingly|(invariable)|ˈɡæɐ̯nə||jeg vil gerne; meget gerne|Jeg vil {gerne} have en billet til Aarhus.|我想要一张去奥胡斯的票。|I'd like a ticket to Aarhus.||particle,discourse
+helst|adv||最好；宁愿|preferably, rather|(superlative of gerne)|ˈhɛlˀsd||helst ikke; jeg vil helst|Jeg vil {helst} sidde ved vinduet.|我最好坐靠窗的位置。|I'd rather sit by the window.||particle,discourse
+hellere|adv||宁可；更愿意|rather|(comparative of gerne)|ˈhɛlɐɐ||hellere end; jeg vil hellere|Jeg vil {hellere} gå end tage bussen.|我宁愿走路也不坐公交。|I'd rather walk than take the bus.||particle,discourse
+desværre|adv||遗憾地|unfortunately|(invariable)|dɛsˈvæɐ̯ɐ|Stress on -vær-.|desværre ikke; jeg kan desværre ikke|Jeg kan {desværre} ikke komme i morgen.|很遗憾我明天来不了。|Unfortunately I can't come tomorrow.||discourse
+heldigvis|adv||幸好|fortunately, luckily|(invariable)|ˈhɛldiˌviˀs|g silent.|heldigvis ikke|{Heldigvis} nåede jeg toget.|幸好我赶上了火车。|Luckily I made the train.||discourse
+faktisk|adv||实际上|actually, in fact|(invariable)|ˈfaktisk||faktisk ikke; det er faktisk rigtigt|Det er {faktisk} ret nemt.|这其实挺简单的。|It's actually quite easy.||discourse
+måske|adv||也许|maybe, perhaps|(invariable)|mʌˈskeˀ|Stress on -ske.|måske ikke; måske senere|{Måske} kommer jeg lidt senere.|也许我会晚一点到。|Maybe I'll come a bit later.||discourse
+sikkert|adv||肯定；大概|surely, probably|(invariable)|ˈseɡ̊ɐt||helt sikkert; han kommer sikkert|Han har {sikkert} glemt det.|他肯定忘了。|He's probably forgotten.||discourse
+selvfølgelig|adv||当然|of course|(invariable)|sɛˈføljəli|l in selv- often dropped: [sɛˈføljəli].|ja, selvfølgelig|{Selvfølgelig} kan du låne min cykel.|你当然可以借我的自行车。|Of course you can borrow my bike.||discourse
+næsten|adv||几乎|almost|(invariable)|ˈnɛsdn̩||næsten aldrig; næsten færdig|Jeg er {næsten} færdig.|我快做完了。|I'm almost done.||discourse
+ret#2|adv||相当|quite, rather|(invariable)|ˈʁad|e is [a] after r.|ret godt; ret dyrt|Det er {ret} koldt i dag.|今天挺冷的。|It's quite cold today.|spoken|discourse
+temmelig|adv||相当|fairly, rather|(invariable)|ˈtɛməli|g silent.|temmelig mange|Der var {temmelig} mange mennesker.|人相当多。|There were rather a lot of people.||discourse
+helt|adv||完全|completely, quite|(invariable)|ˈheːˀlt||helt sikkert; helt fint; ikke helt|Det er {helt} fint med mig.|我完全没问题。|That's completely fine with me.||discourse
+især|adv||尤其|especially|(invariable)|iˈsɛɐ̯ˀ|Stress on -sær.|især om vinteren|Jeg savner {især} maden hjemmefra.|我尤其想念家乡的食物。|I especially miss the food from home.||discourse
+for eksempel|phr||例如|for example|(fixed expression)|fɒ ɛkˈsɛmˀbl̩|Abbreviated f.eks.|for eksempel; f.eks.|Du kan {for} {eksempel} tage bussen.|比如你可以坐公交。|You could take the bus, for example.||discourse
+i hvert fald|phr||至少；无论如何|at least; in any case|(fixed expression)|i ˈvæɐ̯t ˈfalˀ|d silent in fald.|i hvert fald ikke|Jeg kommer {i} {hvert} {fald} ikke før klokken otte.|我反正八点前到不了。|In any case I won't be there before eight.|spoken|discourse
+i stedet|phr||代替；反而|instead|(fixed expression)|i ˈsdeðˀ||i stedet for|Lad os tage toget {i} {stedet}.|我们改坐火车吧。|Let's take the train instead.||discourse
+i stedet for|prep||代替|instead of|(fixed expression)|i ˈsdeð fɒ||i stedet for at|Jeg drikker te {i} {stedet} {for} kaffe.|我喝茶而不是咖啡。|I drink tea instead of coffee.||discourse
+alligevel ikke|phr||（改变主意）还是不了|not after all|(fixed expression)|ˈaliəˌvɛl ˈeɡ̊ə||jeg kommer alligevel ikke|Jeg kommer {alligevel} {ikke} i aften.|我今晚还是不去了。|I'm not coming tonight after all.|spoken|discourse
+alene|adv||独自|alone|(invariable)|æˈleːnə|Stress on -le-.|bo alene; være alene|Jeg bor {alene} i en lille lejlighed.|我一个人住一套小公寓。|I live alone in a small flat.||housing,social
+ude|adv||在外面|out, outside|(invariable)|ˈuːðə|Soft d.|ude i byen; spise ude|Vi spiser {ude} i aften.|我们今晚在外面吃。|We're eating out tonight.||daily-life
+inde|adv||在里面|in, inside|(invariable)|ˈenə|i is [e].|inde i byen; blive inde|Vi bliver {inde} i dag, det regner.|今天下雨，我们待在屋里。|We're staying in today, it's raining.||daily-life
+oppe|adv||在上面；醒着|up, upstairs; awake|(invariable)|ˈʌbə||være oppe; oppe på tredje sal|Er du stadig {oppe}?|你还没睡？|Are you still up?||daily-life
+nede|adv||在下面|down, downstairs|(invariable)|ˈneːðə|Soft d.|nede i kælderen; nede ved vandet|Cyklerne står {nede} i gården.|自行车在楼下院子里。|The bikes are down in the courtyard.||daily-life
+henne|adv||在（那边）|over at, (located) there|(invariable)|ˈhɛnə|Used with hvor: Hvor er du henne?|hvor er du henne?; henne i butikken|Hvor er du {henne}?|你在哪儿？|Where are you?|spoken|daily-life
+væk|adv||离开；不见了|away; gone|(invariable)|ˈvɛk||gå væk; være væk; langt væk|Mine nøgler er {væk}.|我的钥匙不见了。|My keys are gone.||daily-life
+tilbage|adv||回来；剩下|back; left over|(invariable)|teˈbæːjə|Stress on -ba-; g is [j].|komme tilbage; ringe tilbage; der er ikke noget tilbage|Jeg er {tilbage} om en halv time.|我半小时后回来。|I'll be back in half an hour.||daily-life
+videre|adv||继续；进一步|on, further|(invariable)|ˈviðɐɐ|Soft d.|gå videre; indtil videre|Vi snakker {videre} i morgen.|我们明天继续聊。|We'll continue the conversation tomorrow.||discourse
+langsomt|adv||慢慢地|slowly|(invariable)|ˈlɑŋˌsʌmˀt||tale langsomt|Kan du tale lidt mere {langsomt}?|你能说慢一点吗？|Could you speak a bit more slowly?||education
+hurtigt|adv||快地|quickly, fast|(invariable)|ˈhoɐ̯tit|g silent; t at end.|så hurtigt som muligt|Danskere taler meget {hurtigt}.|丹麦人说话很快。|Danes speak very fast.||education
+højt|adv||大声地；高|loudly; high|(invariable)|ˈhʌjˀt|ø is [ʌ].|tale højt; læse højt|Du må gerne læse {højt}.|你可以大声朗读。|Feel free to read aloud.||education
+lavt|adv||小声地；低|quietly; low|(invariable)|ˈlɑwˀt|v is [w].|tale lavt|Tal lidt {lavt}, babyen sover.|说话小声点，宝宝在睡觉。|Speak quietly, the baby's asleep.||daily-life
+tidligt|adv||早|early|(invariable)|ˈtiðlit|Soft d; final g silent.|stå tidligt op; for tidligt|Jeg står {tidligt} op på hverdage.|工作日我起得早。|I get up early on weekdays.||time
+sent|adv||晚|late|(invariable)|ˈseːˀnt||komme for sent; sent om aftenen|Undskyld, jeg kommer lidt {sent}.|抱歉，我会晚一点到。|Sorry, I'll be a bit late.||time
+for sent|phr||迟到；太晚|too late|(fixed expression)|fɒ ˈseːˀnt||komme for sent|Jeg kom {for} {sent} til forelæsningen.|我上课迟到了。|I was late for the lecture.||time
+til tiden|phr||准时|on time|(fixed expression)|te ˈtiːðn̩||komme til tiden|Toget kom faktisk {til} {tiden} i dag.|今天火车居然准时到了。|The train actually arrived on time today.||time,transport
+med det samme|phr||立刻|immediately, right away|(fixed expression)|mɛ de ˈsɑmə||med det samme|Jeg ringer tilbage {med} {det} {samme}.|我马上回电话。|I'll call back right away.||time
+et øjeblik|phr||一会儿；稍等|a moment|(fixed expression)|ed ˈʌjəˌblek|ø is [ʌ].|vent et øjeblik; et øjeblik!|Vent {et} {øjeblik}, jeg kommer.|稍等，我来了。|Wait a moment, I'm coming.||time
+længe|adv||很久|long (time)|(invariable)|ˈlɛŋə||hvor længe; for længe siden|Hvor {længe} har du læst dansk?|你学丹麦语多久了？|How long have you been studying Danish?||time
+hele tiden|phr||一直|all the time|(fixed expression)|ˈheːlə ˈtiːðn̩||hele tiden|Det regner {hele} {tiden}.|一直在下雨。|It's raining all the time.|spoken|time
+først|adv||首先；才|first; not until|(invariable)|ˈfœɐ̯sd||først og fremmest; først i morgen|Jeg får {først} svar i næste uge.|我下周才会得到回复。|I won't get an answer until next week.||time,discourse
+til sidst|phr||最后|in the end, finally|(fixed expression)|te ˈsisd||til sidst|{Til} {sidst} fandt vi en lejlighed.|最后我们找到了一套公寓。|In the end we found a flat.||time,discourse
+bagefter|adv||之后|afterwards|(invariable)|ˈbæːjəˌɛfdɐ||lige bagefter|Vi spiser først og går en tur {bagefter}.|我们先吃饭，之后去散步。|We'll eat first and go for a walk afterwards.||time

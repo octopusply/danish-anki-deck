@@ -1,0 +1,74 @@
+# A2 food, shopping, money
+madpakke|n|en|便当；午餐盒|packed lunch|madpakken, madpakker, madpakkerne|ˈmaðˌpaɡ̊ə|Soft d in mad.|smøre madpakke; tage madpakke med|Jeg smører {madpakke} hver morgen.|我每天早上做便当。|I make a packed lunch every morning.||food,culture
+rugbrød|n|et|黑麦面包|rye bread|rugbrødet|ˈʁuˌbʁœðˀ|g silent; ø is [œ].|en skive rugbrød; rugbrød med pålæg|Danskerne spiser {rugbrød} til frokost.|丹麦人午饭吃黑麦面包。|Danes eat rye bread for lunch.||food,culture
+pålæg|n|et|（面包上的）配料|sandwich topping (cold cuts, cheese)|pålægget|ˈpʰɔˌlɛˀɡ||pålæg til madpakken|Hvad vil du have som {pålæg}?|你面包上想放什么？|What would you like on your bread?||food,culture
+rundstykke|n|et|小圆面包|bread roll|rundstykket, rundstykker, rundstykkerne|ˈʁɔnˌstøɡ̊ə|d silent.|rundstykker søndag morgen|Vi spiser {rundstykker} søndag morgen.|我们周日早上吃小圆面包。|We eat bread rolls on Sunday morning.||food,culture
+grøntsag|n|en|蔬菜|vegetable|grøntsagen, grøntsager, grøntsagerne|ˈɡʁœnˌsæːˀ|g silent; t often dropped.|friske grøntsager; spise flere grøntsager|Jeg prøver at spise flere {grøntsager}.|我尽量多吃蔬菜。|I try to eat more vegetables.||food,health
+frugt|n|en|水果|fruit|frugten, frugter, frugterne|ˈfʁɔɡd|u is [ɔ].|frisk frugt; et stykke frugt|Børnene får {frugt} i børnehaven.|孩子们在幼儿园吃水果。|The children get fruit at kindergarten.||food
+kartoffel|n|en|土豆|potato|kartoflen, kartofler, kartoflerne|kʰaˈtʰʌfl̩|Stress on -tof-.|kogte kartofler; nye kartofler|Til middag får vi fisk og {kartofler}.|晚饭我们吃鱼和土豆。|We're having fish and potatoes for dinner.||food
+løg|n|et|洋葱|onion|løget, løg, løgene|ˈlɔjˀ|øg is [ɔj].|hakke et løg; rødløg|Start med at hakke et {løg}.|先切一个洋葱。|Start by chopping an onion.||food
+kylling|n|en|鸡肉；小鸡|chicken|kyllingen, kyllinger, kyllingerne|ˈkʰyleŋ||stegt kylling; kyllingebryst|Vi laver {kylling} i ovnen.|我们用烤箱做鸡。|We're making chicken in the oven.||food
+oksekød|n|et|牛肉|beef|oksekødet|ˈʌksəˌkʰøð|Soft d.|hakket oksekød|Jeg har købt hakket {oksekød} til lasagnen.|我买了牛肉末做千层面。|I bought minced beef for the lasagne.||food
+svinekød|n|et|猪肉|pork|svinekødet|ˈsviːnəˌkʰøð||spise svinekød|Jeg spiser ikke {svinekød}.|我不吃猪肉。|I don't eat pork.||food
+fisk|n|en|鱼|fish|fisken, fisk, fiskene|ˈfesk|i is [e].|frisk fisk; fisk og kartofler|Vi spiser {fisk} mindst en gang om ugen.|我们每周至少吃一次鱼。|We eat fish at least once a week.||food
+ost|n|en|奶酪|cheese|osten, oste, ostene|ˈʌsd||en skive ost; skære ost|Kan du skære lidt {ost}?|你能切点奶酪吗？|Could you slice some cheese?||food
+smør|n|et|黄油|butter|smørret|ˈsmœɐ̯||smør på brødet|Der er ikke mere {smør}.|没有黄油了。|There's no more butter.||food
+mel|n|et|面粉|flour|melet|ˈmeːˀl||et kilo mel|Vi mangler {mel} til kagen.|我们做蛋糕缺面粉。|We're out of flour for the cake.||food
+krydderi|n|et|香料|spice|krydderiet, krydderier, krydderierne|kʰʁøðɐˈʁiˀ|dd is soft d; stress on -ri.|stærke krydderier|Danskere bruger ikke så mange stærke {krydderier}.|丹麦人不怎么用辣的香料。|Danes don't use many hot spices.||food,culture
+salt|n|et|盐|salt|saltet|ˈsalˀt||salt og peber; en knivspids salt|Der mangler lidt {salt} i suppen.|汤里少了点盐。|The soup needs a bit of salt.||food
+sukker|n|et|糖|sugar|sukkeret|ˈsɔɡ̊ɐ|u is [ɔ].|uden sukker; tage sukker i kaffen|Jeg tager ikke {sukker} i kaffen.|我咖啡里不加糖。|I don't take sugar in my coffee.||food
+suppe|n|en|汤|soup|suppen, supper, supperne|ˈsobə|u is [o]; pp is [b].|lave suppe; varm suppe|Om vinteren laver jeg tit {suppe}.|冬天我经常做汤。|In winter I often make soup.||food
+morgenmad|n|en|早餐|breakfast|morgenmaden|ˈmɒːɒnˌmað|morgen is [ˈmɒːɒn].|spise morgenmad|Hvad spiser du til {morgenmad}?|你早餐吃什么？|What do you have for breakfast?||food
+frokost|n|en|午餐|lunch|frokosten, frokoster, frokosterne|ˈfʁoˌkʰʌsd||spise frokost; frokostpause|Vi holder {frokost} klokken tolv.|我们十二点吃午饭。|We have lunch at twelve.||food,work
+aftensmad|n|en|晚餐|dinner, supper|aftensmaden|ˈɑftn̩sˌmað|Soft d.|lave aftensmad; hvad skal vi have til aftensmad?|Hvad skal vi have til {aftensmad}?|我们晚饭吃什么？|What are we having for dinner?||food
+ret|n|en|菜肴|dish (food)|retten, retter, retterne|ˈʁad|e is [a] after r.|en dansk ret; hovedret; forret|Hvad er dagens {ret}?|今日特色菜是什么？|What's the dish of the day?||food
+opskrift|n|en|食谱|recipe|opskriften, opskrifter, opskrifterne|ˈʌbˌskʁefd||følge en opskrift|Har du en god {opskrift} på boller?|你有做小面包的好食谱吗？|Do you have a good recipe for buns?||food
+smage|v||尝；有…的味道|to taste|smager, smagte, smagt|ˈsmæːjə|g is [j]; often [ˈsmæːˀ].|smage på; det smager godt|Maden {smager} rigtig godt.|饭菜很好吃。|The food tastes really good.||food
+lækker|adj||美味的；诱人的|delicious, lovely|lækkert, lækre|ˈlɛɡ̊ɐ||lækker mad; det ser lækkert ud|Det ser {lækkert} ud!|看起来很好吃！|That looks delicious!|spoken|food
+sulten|adj||饿的|hungry|sultent, sultne|ˈsultn̩|-en reduced.|være sulten|Jeg er så {sulten}, at jeg kunne spise en hest.|我饿得能吃下一匹马。|I'm so hungry I could eat a horse.||food
+tørstig|adj||渴的|thirsty|tørstigt, tørstige|ˈtœɐ̯sdi|g silent.|være tørstig|Er du {tørstig}? Vil du have et glas vand?|你渴吗？要一杯水吗？|Are you thirsty? Would you like a glass of water?||food
+mæt|adj||饱的|full (after eating)|mæt, mætte|ˈmɛt||blive mæt; jeg er mæt|Nej tak, jeg er helt {mæt}.|不用了谢谢，我已经很饱了。|No thanks, I'm completely full.||food
+frisk|adj||新鲜的；精神的|fresh; energetic|friskt, friske|ˈfʁesk|i is [e].|frisk frugt; frisk luft; frisk på|Er du {frisk} på en gåtur?|你想去散个步吗？|Are you up for a walk?|spoken|food,social
+sund|adj||健康的（有益健康）|healthy|sundt, sunde|ˈsɔnˀ|d silent; u is [ɔ].|sund mad; leve sundt|Det er {sundt} at cykle hver dag.|每天骑车很健康。|Cycling every day is healthy.||health,food
+usund|adj||不健康的|unhealthy|usundt, usunde|ˈuˌsɔnˀ||usund mad|Fastfood er {usundt}, men nemt.|快餐不健康，但很方便。|Fast food is unhealthy but easy.||health,food
+økologisk|adj||有机的|organic|økologisk, økologiske|økoˈloːˀisk|Stress on -lo-.|økologiske æg; købe økologisk|Vi køber mest {økologiske} grøntsager.|我们主要买有机蔬菜。|We mostly buy organic vegetables.||food,environment
+vegetar|n|en|素食者|vegetarian|vegetaren, vegetarer, vegetarerne|veɡeˈtɑːˀ|Stress on -tar.|være vegetar|Min kæreste er {vegetar}.|我的对象是素食者。|My partner is vegetarian.||food
+pris|n|en|价格|price|prisen, priser, priserne|ˈpʁiˀs||til en god pris; priserne stiger|{Priserne} i supermarkedet er steget meget.|超市的价格涨了很多。|Prices in the supermarket have gone up a lot.||shopping,economy
+billig|adj||便宜的|cheap|billigt, billige|ˈbili|g silent.|billig mad; det er billigt|Det er {billigere} at handle i Lidl.|在 Lidl 买东西更便宜。|It's cheaper to shop at Lidl.||shopping
+dyr|adj||贵的|expensive|dyrt, dyre|ˈdyɐ̯ˀ||alt for dyrt; dyr at bo i|København er en {dyr} by at bo i.|哥本哈根是一个生活成本高的城市。|Copenhagen is an expensive city to live in.||shopping,economy
+udsalg|n|et|打折季；大甩卖|sale|udsalget, udsalg, udsalgene|ˈuðˌsalˀ|g silent.|på udsalg; januarudsalg|Jeg købte jakken på {udsalg}.|我在打折时买的这件夹克。|I bought the jacket in the sale.||shopping
+rabat|n|en|折扣|discount|rabatten, rabatter, rabatterne|ʁaˈbat|Stress on -bat.|få rabat; studierabat|Får man {rabat} som studerende?|学生有折扣吗？|Do you get a discount as a student?||shopping
+kvittering|n|en|收据|receipt|kvitteringen, kvitteringer, kvitteringerne|kviˈteːʁeŋ|Stress on -te-.|gemme kvitteringen|Vil du have {kvitteringen} med?|你要收据吗？|Would you like the receipt?||shopping
+bytte|v||交换；退换|to exchange|bytter, byttede, byttet|ˈbydə|tt is unaspirated [d].|bytte en vare; bytte med nogen|Kan jeg {bytte} skoene, hvis de ikke passer?|鞋子不合适的话可以换吗？|Can I exchange the shoes if they don't fit?||shopping
+passe|v||合适；照看；准确|to fit; to look after; to be right|passer, passede, passet|ˈpasə||det passer; passe børn; passe på|Bukserne {passer} ikke. De er for små.|裤子不合身，太小了。|The trousers don't fit. They're too small.||shopping
+størrelse|n|en|尺码；大小|size|størrelsen, størrelser, størrelserne|ˈstœɐ̯ʌlsə||hvilken størrelse?; en større størrelse|Har I den i en større {størrelse}?|这件有大一号的吗？|Do you have it in a bigger size?||shopping
+tøj|n|et|衣服|clothes|tøjet|ˈtʰʌjˀ|øj is [ʌj].|købe tøj; skifte tøj; vaske tøj|Jeg skal lige skifte {tøj}.|我得去换一下衣服。|I just need to change my clothes.||shopping
+jakke|n|en|夹克|jacket|jakken, jakker, jakkerne|ˈjaɡ̊ə||tage jakke på; en varm jakke|Tag en varm {jakke} på, det blæser.|穿件暖和的外套，风很大。|Put on a warm jacket, it's windy.||shopping,weather
+sko|n|en|鞋|shoe|skoen, sko, skoene|ˈskoˀ|Plural is also sko.|tage sko på; et par sko|Tag {skoene} af i entréen, tak.|请在门厅脱鞋。|Please take your shoes off in the hall.||shopping,culture
+regnjakke|n|en|雨衣|raincoat|regnjakken, regnjakker, regnjakkerne|ˈʁɑjnˌjaɡ̊ə|eg is [ɑj].|tage regnjakke på|Uden {regnjakke} overlever man ikke i Danmark.|在丹麦没有雨衣可活不下去。|You can't survive in Denmark without a raincoat.|spoken|weather,culture
+penge|n|pl|钱|money|pengene (plural only)|ˈpʰɛŋə||tjene penge; spare penge; bruge penge|Jeg prøver at spare {penge} op til en rejse.|我在为旅行存钱。|I'm trying to save money for a trip.||economy
+kontanter|n|pl|现金|cash|kontanterne (plural only)|kʰʌnˈtanˀtɐ|Stress on -tant-.|betale kontant; hæve kontanter|Mange steder tager ikke imod {kontanter} længere.|很多地方不再收现金了。|Many places don't take cash any more.||shopping,economy
+kort|n|et|卡；地图|card; map|kortet, kort, kortene|ˈkʰɒːt||betale med kort; sundhedskort; et kort over byen|Kan jeg betale med {kort}?|我可以刷卡吗？|Can I pay by card?||shopping
+konto|n|en|账户|account|kontoen, konti / kontoer|ˈkʰʌnto||oprette en konto; bankkonto|Jeg har oprettet en {konto} i banken.|我在银行开了一个账户。|I've opened an account at the bank.||economy
+spare|v||节省；存（钱）|to save|sparer, sparede, sparet|ˈsbɑːɑ|-re is [ɑ].|spare penge; spare op; spare tid|Vi {sparer} op til en ny sofa.|我们在攒钱买新沙发。|We're saving up for a new sofa.||economy
+tjene|v||挣（钱）|to earn|tjener, tjente, tjent|ˈtjeːnə||tjene penge; tjene godt|Hvor meget {tjener} man som studentermedhjælper?|学生助理能挣多少钱？|How much do you earn as a student assistant?||work,economy
+gratis|adj||免费的|free (of charge)|(invariable)|ˈɡʁɑːtis||gratis adgang; det er gratis|Det er {gratis} at komme ind på museet om onsdagen.|周三参观博物馆免费。|It's free to get into the museum on Wednesdays.||shopping
+kunde|n|en|顾客|customer|kunden, kunder, kunderne|ˈkʰɔnə|nd is [n].|en fast kunde; kundeservice|Der er mange {kunder} i butikken i dag.|今天店里顾客很多。|There are lots of customers in the shop today.||shopping,work
+vare|n|en|商品|item, product|varen, varer, varerne|ˈvɑːɑ|-re is [ɑ].|varer på lager; dagligvarer|{Varen} er desværre udsolgt.|很遗憾这件商品卖完了。|Unfortunately the item is sold out.||shopping
+udsolgt|adj||售罄的|sold out|udsolgt, udsolgte|ˈuðˌsʌlˀt|g silent.|være udsolgt|Billetterne var {udsolgt} på ti minutter.|票在十分钟内就卖光了。|The tickets sold out in ten minutes.||shopping
+pose|n|en|袋子|bag (plastic or paper)|posen, poser, poserne|ˈpʰoːsə||en pose; skal du have en pose?|Skal du have en {pose}?|你要袋子吗？|Do you need a bag?||shopping
+flaske|n|en|瓶子|bottle|flasken, flasker, flaskerne|ˈflaskə||en flaske vin; pant på flasker|Husk at aflevere {flaskerne} og få pant.|记得退瓶子拿押金。|Remember to return the bottles for the deposit.||shopping,environment
+pant|n|en|（瓶子）押金|deposit (on bottles and cans)|panten|ˈpʰanˀt||pant på flasker; pantautomat|Der er {pant} på de fleste dåser og flasker.|大部分罐子和瓶子都有押金。|There's a deposit on most cans and bottles.||shopping,environment,culture
+dåse|n|en|罐头|can, tin|dåsen, dåser, dåserne|ˈdɔːsə||en dåse cola; dåsemad|Jeg købte en {dåse} tomater.|我买了一罐番茄。|I bought a tin of tomatoes.||food
+stykke|n|et|块；片；件|piece|stykket, stykker, stykkerne|ˈstøɡ̊ə|y is [ø].|et stykke kage; i stykker (= broken)|Vil du have et {stykke} kage?|你要一块蛋糕吗？|Would you like a piece of cake?||food
+i stykker|phr||坏了的|broken|(fixed expression)|i ˈstøɡ̊ɐ||gå i stykker; være i stykker|Min telefon er gået {i} {stykker}.|我的手机坏了。|My phone has broken.|spoken|daily-life
+kage|n|en|蛋糕|cake|kagen, kager, kagerne|ˈkʰæːjə|g is [j].|bage kage; et stykke kage|Det er min tur til at tage {kage} med på arbejde.|轮到我带蛋糕去上班了。|It's my turn to bring cake to work.||food,culture,work
+bage|v||烘焙|to bake|bager, bagte, bagt|ˈbæːjə|g is [j].|bage brød; bage kage|Vi {bagte} boller i weekenden.|我们周末烤了小面包。|We baked buns at the weekend.||food
+koge|v||煮；烧开|to boil, to cook|koger, kogte, kogt|ˈkʰɔːwə|g is [w].|koge vand; koge æg; kogte kartofler|Vand {koger} ved 100 grader.|水在一百度沸腾。|Water boils at 100 degrees.||food
+stege|v||煎；烤|to fry, to roast|steger, stegte, stegt|ˈstɑjə|eg is [ɑj].|stege kød; stegt flæsk|Hun {steger} fisken i smør.|她用黄油煎鱼。|She fries the fish in butter.||food
+skære|v||切|to cut|skærer, skar, skåret|ˈskɛːɐ||skære brød; skære i stykker|Kan du {skære} brødet?|你能切一下面包吗？|Can you cut the bread?||food
+blande|v||混合|to mix|blander, blandede, blandet|ˈblanə|nd is [n].|blande sammen; blande sig i|{Bland} mel og sukker i en skål.|把面粉和糖在碗里混合。|Mix the flour and sugar in a bowl.||food
+dække bord|v||摆餐具|to lay the table|dækker bord, dækkede bord, dækket bord|ˈdɛɡ̊ə ˈboɐ̯ˀ||dække bord til fire|Kan du {dække} {bord}? Maden er snart klar.|你能摆一下餐具吗？饭快好了。|Can you lay the table? Dinner's almost ready.||food,housing
+skål|n|en|碗；干杯|bowl; cheers|skålen, skåle, skålene|ˈskɔːˀl|'Skål!' = Cheers!|en skål suppe; skål!|{Skål}, og tillykke med fødselsdagen!|干杯，生日快乐！|Cheers, and happy birthday!||food,culture
+tallerken|n|en|盘子|plate|tallerkenen, tallerkener, tallerkenerne|tæˈlɛɐ̯kn̩|Stress on -ler-.|en dyb tallerken; tage en tallerken|Sæt {tallerkenerne} i opvaskemaskinen.|把盘子放进洗碗机。|Put the plates in the dishwasher.||food,housing
+glas|n|et|玻璃杯；玻璃|glass|glasset, glas, glassene|ˈɡlas||et glas vand; skål i et glas|Må jeg få et {glas} vand?|我可以要一杯水吗？|Can I have a glass of water?||food

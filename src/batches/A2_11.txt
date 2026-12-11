@@ -1,0 +1,64 @@
+# A2 final: society, everyday expressions, more verbs
+dansker|n|en|丹麦人|Dane|danskeren, danskere, danskerne|ˈdansgɐ||en ægte dansker|Mange {danskere} cykler hele året.|很多丹麦人一年四季骑车。|Many Danes cycle all year round.||culture,society
+borger|n|en|公民；市民|citizen|borgeren, borgere, borgerne|ˈbɒːwɐ|g is [w].|danske borgere; borgerservice|Alle {borgere} har ret til en læge.|所有公民都有权看医生。|All citizens are entitled to a doctor.||society
+befolkning|n|en|人口|population|befolkningen|beˈfʌlɡ̊neŋ||Danmarks befolkning|Danmark har en {befolkning} på cirka seks millioner.|丹麦人口约六百万。|Denmark has a population of about six million.||society
+mennesker|n|pl|人们|people|menneskene (pl. of menneske)|ˈmɛnəsgɐ||mange mennesker; unge mennesker|Der var mange {mennesker} på Strøget.|步行街上人很多。|There were lots of people on Strøget.||society
+folk|n|pl|人们（口语）|people, folks|folket (= the people)|ˈfʌlˀk||folk siger; mange folk|{Folk} siger, at danskerne er reserverede.|人们说丹麦人很拘谨。|People say Danes are reserved.|spoken|society
+kultur|n|en|文化|culture|kulturen, kulturer, kulturerne|kʰulˈtuɐ̯ˀ|Stress on -tur.|dansk kultur; kulturforskelle|Det tager tid at forstå en ny {kultur}.|理解一种新文化需要时间。|It takes time to understand a new culture.||culture
+tradition|n|en|传统|tradition|traditionen, traditioner, traditionerne|tʁadiˈɕoːˀn|ti is [ɕ].|en gammel tradition; holde fast i traditioner|Det er en dansk {tradition} at spise risalamande til jul.|圣诞节吃米布丁是丹麦传统。|It's a Danish tradition to eat risalamande at Christmas.||culture
+vane|n|en|习惯|habit|vanen, vaner, vanerne|ˈvæːnə||en god vane; af gammel vane|Det er blevet en {vane} at cykle på arbejde.|骑车上班已经成了习惯。|Cycling to work has become a habit.||daily-life
+fridag|n|en|休息日|day off|fridagen, fridage, fridagene|ˈfʁiˌdæːˀ||holde fridag; en fridag|Hvad laver du på din {fridag}?|你休息日做什么？|What do you do on your day off?||work
+helligdag|n|en|公共假日|public holiday|helligdagen, helligdage, helligdagene|ˈhɛliˌdæːˀ|g silent.|på helligdage|Butikkerne er lukket på {helligdage}.|公共假日商店都关门。|Shops are closed on public holidays.||culture
+åbningstid|n|en|营业时间|opening hours|åbningstiden, åbningstider, åbningstiderne|ˈɔːbneŋsˌtiðˀ||åbningstider|Hvad er bibliotekets {åbningstider}?|图书馆的开放时间是什么？|What are the library's opening hours?||public-services
+åben|adj||开着的|open|åbent, åbne|ˈɔːbən||have åbent; døren står åben|Butikken har {åbent} til klokken ti.|这家店开到十点。|The shop is open until ten.||shopping
+lukket|adj||关着的|closed|lukket, lukkede|ˈlɔɡ̊əð||have lukket; lukket for i dag|Apoteket har {lukket} om søndagen.|药店周日关门。|The pharmacy is closed on Sundays.||shopping
+optaget|adj||被占用的；忙的|busy, taken, engaged|optaget, optagne|ˈʌbˌtʰæːˀəð|g silent.|pladsen er optaget; linjen er optaget|Er den her plads {optaget}?|这个座位有人吗？|Is this seat taken?||daily-life
+ledige stillinger|phr||空缺职位|job vacancies|(fixed expression)|ˈleːðiə ˈsdeleŋɐ||se ledige stillinger|Jeg kigger efter {ledige} {stillinger} på Jobindex.|我在 Jobindex 上找空缺职位。|I'm looking for vacancies on Jobindex.||work
+kigge|v||看；瞧|to look|kigger, kiggede, kigget|ˈkʰiɡ̊ə||kigge på; kigge efter; kigge forbi|Jeg {kigger} bare, tak.|我只是看看，谢谢。|I'm just looking, thanks.|spoken|shopping
+kigge efter|v||寻找|to look for|kigger efter, kiggede efter, kigget efter|ˈkʰiɡ̊ə ˈɛfdɐ||kigge efter en lejlighed|Jeg {kigger} {efter} et nyt job.|我在找新工作。|I'm looking for a new job.||work
+lede efter|v||寻找|to look for, to search for|leder efter, ledte efter, ledt efter|ˈleːðə ˈɛfdɐ|Soft d.|lede efter nøglerne|Jeg har {ledt} {efter} mine nøgler i en time.|我找钥匙找了一个小时。|I've been looking for my keys for an hour.||daily-life
+få øje på|v||看到；发现|to catch sight of, to spot|får øje på, fik øje på, fået øje på|ˈfɔˀ ˈʌjə pʰɔ||få øje på nogen|Jeg {fik} {øje} {på} hende i mængden.|我在人群中发现了她。|I spotted her in the crowd.||daily-life
+opleve|v||经历；体验|to experience|oplever, oplevede, oplevet|ˈʌbˌleːˀvə||opleve noget nyt|Jeg vil gerne {opleve} mere af Danmark.|我想更多地体验丹麦。|I'd like to experience more of Denmark.||travel
+oplevelse|n|en|经历；体验|experience (an event)|oplevelsen, oplevelser, oplevelserne|ˈʌbˌleːˀvəlsə||en god oplevelse|Det var en fantastisk {oplevelse}.|那是一次很棒的经历。|It was a fantastic experience.||travel
+deltage|v||参加|to take part|deltager, deltog, deltaget|ˈdeːlˌtʰæːˀ|g in tage silent.|deltage i et møde|Hvor mange {deltager} i kurset?|有多少人参加这个课程？|How many people are taking part in the course?|formal|education,social
+melde sig til|v||报名参加|to sign up for|melder sig til, meldte sig til, meldt sig til|ˈmɛlə sɑj te|ld is [l].|melde sig til et hold|Jeg har {meldt} {mig} {til} et løbehold.|我报名了一个跑步小组。|I've signed up for a running group.||leisure
+hold|n|et|队；小组|team; class, group|holdet, hold, holdene|ˈhʌlˀ|d silent.|et fodboldhold; gå på hold|Vi er tolv på {holdet}.|我们组有十二个人。|There are twelve of us on the team.||leisure,education
+forening|n|en|协会；俱乐部|club, association|foreningen, foreninger, foreningerne|fɒˈeːˀneŋ||melde sig ind i en forening|Danskere elsker at være med i en {forening}.|丹麦人喜欢加入协会。|Danes love being members of a club.||culture,leisure
+frivillig|adj||自愿的；志愿者|voluntary; volunteer|frivilligt, frivillige|fʁiˈvilˀi|Stress on -vil-.|frivilligt arbejde; være frivillig|Hun arbejder {frivilligt} i en genbrugsbutik.|她在一家二手店做志愿者。|She volunteers in a charity shop.||society
+genbrug|n|et|回收；二手|recycling; second-hand|genbruget|ˈɡɛnˌbʁuˀ|g silent.|købe genbrug; genbrugsstation|Jeg køber det meste af mit tøj i {genbrug}.|我大部分衣服是在二手店买的。|I buy most of my clothes second-hand.||environment,shopping
+miljø|n|et|环境|environment|miljøet|milˈjøˀ|Stress on -jø.|godt for miljøet; arbejdsmiljø|Det er godt for {miljøet} at cykle.|骑车对环境有好处。|Cycling is good for the environment.||environment
+politik|n|en|政治|politics|politikken|poliˈtik|Stress on -tik.|interessere sig for politik|Interesserer du dig for {politik}?|你对政治感兴趣吗？|Are you interested in politics?||society
+valg|n|et|选举；选择|election; choice|valget, valg, valgene|ˈvalˀ|g silent.|stemme til valget; et svært valg|Der er {valg} til kommunalbestyrelsen i november.|十一月有市议会选举。|There's a local council election in November.||society
+stemme|v||投票|to vote|stemmer, stemte, stemt|ˈsdɛmə||stemme til valget; stemme på|Må udlændinge {stemme} til kommunalvalget?|外国人可以在市选举中投票吗？|Can foreigners vote in the local election?||society
+stemme#2|n|en|声音；选票|voice; vote|stemmen, stemmer, stemmerne|ˈsdɛmə||en dyb stemme; afgive sin stemme|Hun har en meget smuk {stemme}.|她的嗓音很好听。|She has a very beautiful voice.||society
+lov|n|en|法律|law|loven, love, lovene|ˈlʌwˀ|v is [w].|ifølge loven; en ny lov|Det er imod {loven} at cykle uden lys.|不开灯骑车是违法的。|It's against the law to cycle without lights.||society
+politi|n|et|警察|police|politiet|poliˈtiˀ|Stress on -ti.|ringe til politiet|Ring til {politiet}, hvis du ser noget mistænkeligt.|看到可疑情况请报警。|Call the police if you see anything suspicious.||society,public-services
+brand|n|en|火灾|fire (destructive)|branden, brande, brandene|ˈbʁanˀ|d silent.|der er brand; brandalarm|Der var {brand} i en lejlighed på Vesterbro.|Vesterbro 的一套公寓发生了火灾。|There was a fire in a flat in Vesterbro.||news
+alarm|n|en|警报|alarm|alarmen, alarmer, alarmerne|aˈlɑːˀm|Stress on -larm.|brandalarm; slå alarm|{Alarmen} gik i gang midt om natten.|半夜警报响了。|The alarm went off in the middle of the night.||housing
+112|n|et|紧急电话 112|112 (emergency number)|(et-hundrede-og-tolv)|ˈeːn ˈen ˈtʰoˀl|Said 'en-en-to' or 'et-et-to'.|ringe 112|Ved ulykker skal du ringe {112}.|发生事故时请拨打112。|In an accident you should call 112.||health,public-services
+hjælpe til|v||帮忙；协助|to help out|hjælper til, hjalp til, hjulpet til|ˈjɛlbə ˈtel||hjælpe til derhjemme|Børnene {hjælper} {til} med opvasken.|孩子们帮忙洗碗。|The children help out with the washing-up.||family
+opvask|n|en|洗碗；待洗的碗|washing-up|opvasken|ˈʌbˌvasg||tage opvasken; opvaskemaskine|Jeg tager {opvasken} i aften.|今晚我来洗碗。|I'll do the washing-up tonight.||housing
+tøjvask|n|en|洗衣服|laundry|tøjvasken|ˈtʰʌjˌvasg||ordne tøjvask|Jeg skal ordne {tøjvask} i weekenden.|我周末要洗衣服。|I need to do laundry at the weekend.||housing
+ordne|v||处理；安排|to sort out, to arrange|ordner, ordnede, ordnet|ˈɒɐ̯dnə|d silent.|ordne noget; det skal jeg nok ordne|Det skal jeg nok {ordne}.|这事我来搞定。|I'll sort that out.|spoken|daily-life
+reparere|v||修理|to repair|reparerer, reparerede, repareret|ʁepaˈʁeːˀɐ|Stress on -re-.|reparere en cykel; få noget repareret|Jeg skal have {repareret} min cykel.|我要去修自行车。|I need to get my bike repaired.||daily-life
+fikse|v||修好（口语）|to fix (informal)|fikser, fiksede, fikset|ˈfeksə|i is [e].|fikse noget|Kan du {fikse} min computer?|你能修好我的电脑吗？|Can you fix my computer?|spoken|daily-life
+punktere|v||爆胎|to get a puncture|punkterer, punkterede, punkteret|pʰɔŋˈteːˀɐ|Stress on -te-.|jeg er punkteret|Jeg er {punkteret} på vej til arbejde.|我上班路上爆胎了。|I got a puncture on the way to work.||transport
+cykelhandler|n|en|自行车店|bike shop (owner)|cykelhandleren, cykelhandlere|ˈsykl̩ˌhanlɐ|d silent.|hos cykelhandleren|Jeg har afleveret cyklen hos {cykelhandleren}.|我把自行车送到了车行。|I've left the bike at the bike shop.||transport
+cykelhjelm|n|en|自行车头盔|bike helmet|cykelhjelmen, cykelhjelme|ˈsykl̩ˌjɛlˀm|hj is [j].|bruge cykelhjelm|Husk {cykelhjelmen}!|别忘了头盔！|Don't forget your helmet!||transport
+lygte|n|en|（自行车）车灯|light (on a bike)|lygten, lygter, lygterne|ˈløɡdə|y is [ø].|cykellygte; tænde lygterne|Du skal have {lygter} på cyklen, når det er mørkt.|天黑时自行车必须开灯。|You must have lights on your bike when it's dark.||transport
+bøde|n|en|罚款|fine|bøden, bøder, bøderne|ˈbøːðə|Soft d.|få en bøde; betale en bøde|Jeg fik en {bøde}, fordi jeg ikke havde tjekket ind.|我因为没刷卡被罚了款。|I got a fine because I hadn't checked in.||transport,public-services
+kontrollør|n|en|查票员|ticket inspector|kontrolløren, kontrollører|kʰʌntʁoˈløɐ̯ˀ|Stress on -lør.|der er kontrollører i toget|Der var {kontrollører} i S-toget i morges.|今天早上 S 线火车上有查票员。|There were ticket inspectors on the S-train this morning.||transport
+myldretid|n|en|高峰时段|rush hour|myldretiden|ˈmylɐˌtiðˀ|d silent.|i myldretiden|Undgå Metroen i {myldretiden}.|避开高峰时段坐地铁。|Avoid the Metro during rush hour.||transport
+forbindelse|n|en|连接；联系；换乘|connection|forbindelsen, forbindelser, forbindelserne|fɒˈbenˀəlsə|d silent.|i forbindelse med; miste forbindelsen|Jeg nåede ikke min {forbindelse} i Odense.|我在欧登塞没赶上换乘。|I missed my connection in Odense.||transport
+sporvogn|n|en|有轨电车|tram, light rail|sporvognen, sporvogne|ˈsbɒːˌvʌwˀn|g is [w].|tage sporvognen|Der kører en ny {sporvogn} i Aarhus.|奥胡斯有新的有轨电车。|There's a new tram in Aarhus.||transport
+færge|n|en|渡轮|ferry|færgen, færger, færgerne|ˈfæɐ̯wə|g is [w].|tage færgen til Bornholm|Vi tager {færgen} til Bornholm i sommer.|今年夏天我们坐渡轮去博恩霍尔姆。|We're taking the ferry to Bornholm this summer.||transport,travel
+motorvej|n|en|高速公路|motorway|motorvejen, motorveje, motorvejene|ˈmoːtɒˌvɑjˀ||på motorvejen|Der er kø på {motorvejen}.|高速公路上堵车。|There's a queue on the motorway.||transport
+benzin|n|en|汽油|petrol|benzinen|bɛnˈsiːˀn|Stress on -zin.|tanke benzin; benzinpriser|{Benzinen} er blevet dyrere.|汽油变贵了。|Petrol has got more expensive.||transport,economy
+kørekort|n|et|驾照|driving licence|kørekortet, kørekort|ˈkʰøːɐˌkʰɒːt||tage kørekort; have kørekort|Jeg har ikke dansk {kørekort} endnu.|我还没有丹麦驾照。|I don't have a Danish driving licence yet.||transport,public-services
+ret til|phr||有权|right to, entitled to|(have ret til)|ˈʁad te||have ret til ferie|Du har {ret} {til} fem ugers ferie.|你有权享受五周假期。|You're entitled to five weeks' holiday.||work,society
+have ret|phr||说得对|to be right|har ret, havde ret, haft ret|ˈhæː ˈʁad||du har ret|Du {har} {ret}, det er for dyrt.|你说得对，太贵了。|You're right, it's too expensive.||argumentation
+være enig|phr||同意|to agree|er enig, var enig, været enig|ˈvɛːɐ ˈeːni|g silent.|være enig med nogen; enig i|Jeg {er} helt {enig} med dig.|我完全同意你。|I completely agree with you.||argumentation
+uenig|adj||不同意的|disagreeing|uenigt, uenige|ˈuˌeːˀni||være uenig i|Vi er {uenige} om, hvor vi skal holde ferie.|我们对去哪儿度假意见不一。|We disagree about where to go on holiday.||argumentation
+diskutere|v||讨论|to discuss|diskuterer, diskuterede, diskuteret|disguˈteːˀɐ|Stress on -te-.|diskutere noget; diskutere med nogen|Vi {diskuterede} det til mødet.|我们在会上讨论了这个问题。|We discussed it at the meeting.||argumentation,work
+foreslå|v||建议|to suggest|foreslår, foreslog, foreslået|ˈfɒːɒˌslɔˀ||foreslå at; foreslå noget|Jeg {foreslår}, at vi mødes klokken to.|我建议我们两点见。|I suggest we meet at two.||argumentation
+aftale#2|v||约定；商定|to agree, to arrange|aftaler, aftalte, aftalt|ˈɑwˌtæːˀlə|af- is [ɑw].|aftale et møde; det er aftalt|Vi har {aftalt} at mødes på fredag.|我们约好周五见。|We've arranged to meet on Friday.||social,work

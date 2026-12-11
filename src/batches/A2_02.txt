@@ -1,0 +1,58 @@
+# A2 home, housing, city
+lejlighed|n|en|公寓|flat, apartment|lejligheden, lejligheder, lejlighederne|ˈlɑjliˌheðˀ|ej is [ɑj]; g silent; final d soft.|leje en lejlighed; en toværelses lejlighed|Vi bor i en lille {lejlighed} på tredje sal.|我们住在四楼的一套小公寓里。|We live in a small flat on the third floor.||housing
+værelse|n|et|房间|room|værelset, værelser, værelserne|ˈvɛːɐlsə|r vocalised.|leje et værelse; et toværelses|Jeg lejer et {værelse} hos en ældre dame.|我在一位老太太家租了一个房间。|I rent a room from an elderly lady.||housing
+husleje|n|en|房租|rent|huslejen, huslejer, huslejerne|ˈhusˌlɑjə||betale husleje; høj husleje|{Huslejen} stiger igen fra januar.|房租从一月起又要涨了。|The rent goes up again from January.||housing,economy
+udlejer|n|en|房东|landlord|udlejeren, udlejere, udlejerne|ˈuðˌlɑjˀɐ|ud- is [uð].|kontakte udlejeren|Jeg har skrevet til {udlejeren} om varmen.|我已经就暖气的问题给房东写了信。|I've written to the landlord about the heating.||housing
+lejer|n|en|租客|tenant|lejeren, lejere, lejerne|ˈlɑjɐ||ny lejer; lejerens rettigheder|Den nye {lejer} flytter ind på mandag.|新租客周一搬进来。|The new tenant moves in on Monday.||housing
+nabo|n|en|邻居|neighbour|naboen, naboer, naboerne|ˈnæːbo||naboen ved siden af; gode naboer|Vores {nabo} har en meget sød hund.|我们的邻居有一只很可爱的狗。|Our neighbour has a very sweet dog.||housing,social
+opgang|n|en|楼梯间（公寓楼的单元）|stairwell, entrance (of a block)|opgangen, opgange, opgangene|ˈʌbˌɡɑŋˀ|p is [b].|i opgangen; samme opgang|Der står en barnevogn i {opgangen}.|楼梯间里停着一辆婴儿车。|There's a pram in the stairwell.||housing
+gård|n|en|院子；农场|courtyard; farm|gården, gårde, gårdene|ˈɡɒːˀ|d silent; stød.|i gården; ude i gården|Børnene leger nede i {gården}.|孩子们在楼下院子里玩。|The children are playing down in the courtyard.||housing
+kælder|n|en|地下室|basement, cellar|kælderen, kældre, kældrene|ˈkʰɛlɐ|d silent.|nede i kælderen; et kælderrum|Cyklen står nede i {kælderen}.|自行车放在地下室。|The bike is down in the basement.||housing
+loft|n|et|天花板；阁楼|ceiling; attic|loftet, lofter, lofterne|ˈlʌft||højt til loftet; oppe på loftet|Der er højt til {loftet} i gamle lejligheder.|老公寓的天花板很高。|Old flats have high ceilings.||housing
+gulv|n|et|地板|floor|gulvet, gulve, gulvene|ˈɡɔlˀ|v silent.|på gulvet; vaske gulv|Der ligger tøj over hele {gulvet}.|地板上到处是衣服。|There are clothes all over the floor.||housing
+væg|n|en|墙|wall|væggen, vægge, væggene|ˈvɛːˀɡ||hænge noget op på væggen|Vi har hængt billeder op på {væggen}.|我们在墙上挂了画。|We've hung pictures on the wall.||housing
+nøgle|n|en|钥匙|key|nøglen, nøgler, nøglerne|ˈnɔjlə|øg is [ɔj].|miste nøglen; en ekstra nøgle|Jeg har glemt min {nøgle} igen.|我又忘带钥匙了。|I've forgotten my key again.||housing
+trappe|n|en|楼梯|stairs, staircase|trappen, trapper, trapperne|ˈtʁɑbə|pp is unaspirated [b].|gå op ad trappen|Elevatoren er i stykker, så vi tager {trappen}.|电梯坏了，所以我们走楼梯。|The lift is broken, so we'll take the stairs.||housing
+elevator|n|en|电梯|lift, elevator|elevatoren, elevatorer, elevatorerne|eləˈvæːtɐ|Stress on -va-.|tage elevatoren|Er der {elevator} i bygningen?|这栋楼有电梯吗？|Is there a lift in the building?||housing
+altan|n|en|阳台|balcony|altanen, altaner, altanerne|alˈtæːˀn|Stress on -tan.|en lejlighed med altan|Om sommeren spiser vi morgenmad på {altanen}.|夏天我们在阳台上吃早餐。|In summer we have breakfast on the balcony.||housing
+have|n|en|花园|garden|haven, haver, haverne|ˈhæːvə|Noun 'have' is said with [v], unlike the verb.|en have med græs; i haven|De har et hus med stor {have}.|他们有一栋带大花园的房子。|They have a house with a big garden.||housing
+badeværelse|n|et|浴室|bathroom|badeværelset, badeværelser, badeværelserne|ˈbæːðəˌvɛːɐlsə|Soft d.|et lille badeværelse; gå på badeværelset|{Badeværelset} er lige til venstre.|浴室就在左边。|The bathroom is just on the left.||housing
+soveværelse|n|et|卧室|bedroom|soveværelset, soveværelser, soveværelserne|ˈsɒwəˌvɛːɐlsə|o in sove is [ɒw].|et stort soveværelse|{Soveværelset} vender ud mod gården.|卧室朝向院子。|The bedroom faces the courtyard.||housing
+stue|n|en|客厅；底层|living room; ground floor|stuen, stuer, stuerne|ˈstuːə|'i stuen' can also mean on the ground floor.|i stuen; bo i stuen|Vi ser film i {stuen} om aftenen.|我们晚上在客厅看电影。|We watch films in the living room in the evening.||housing
+møbel|n|et|家具|piece of furniture|møblet, møbler, møblerne|ˈmøːˀbl̩|-el reduced.|nye møbler; brugte møbler|Vi har købt brugte {møbler} på DBA.|我们在 DBA 上买了二手家具。|We bought second-hand furniture on DBA.||housing,shopping
+skab|n|et|柜子|cupboard, wardrobe|skabet, skabe, skabene|ˈskæːˀb||i skabet; et køleskab|Kopperne står i {skabet} over vasken.|杯子放在水槽上方的柜子里。|The cups are in the cupboard above the sink.||housing
+køleskab|n|et|冰箱|fridge|køleskabet, køleskabe, køleskabene|ˈkʰøːləˌskæːˀb||i køleskabet; tømme køleskabet|Der er mælk i {køleskabet}.|冰箱里有牛奶。|There's milk in the fridge.||housing,food
+komfur|n|et|炉灶|cooker, stove|komfuret, komfurer, komfurerne|kʌmˈfuɐ̯ˀ|Stress on -fur.|tænde for komfuret; et induktionskomfur|Gryden står på {komfuret}.|锅在炉子上。|The pot is on the cooker.||housing,food
+vaskemaskine|n|en|洗衣机|washing machine|vaskemaskinen, vaskemaskiner, vaskemaskinerne|ˈvaskəmaˌskiːnə||sætte vaskemaskinen i gang|{Vaskemaskinen} i kælderen er i stykker.|地下室的洗衣机坏了。|The washing machine in the basement is broken.||housing
+varme|n|en|暖气；热|heating; heat|varmen|ˈvɑːmə|r vocalised.|skrue op for varmen; varmen virker ikke|{Varmen} virker ikke i soveværelset.|卧室的暖气不工作。|The heating isn't working in the bedroom.||housing
+strøm|n|en|电；水流|electricity; current|strømmen|ˈstʁœmˀ|ø is [œ].|strømmen er gået; betale for strøm|Vi betaler meget for {strøm} om vinteren.|我们冬天电费很高。|We pay a lot for electricity in winter.||housing,economy
+affald|n|et|垃圾|rubbish, waste|affaldet|ˈɑwˌfalˀ|af- is [ɑw]; d silent.|sortere affald; smide affald ud|Hvor skal jeg smide {affaldet} ud?|垃圾要扔在哪里？|Where do I throw the rubbish?||housing,environment
+skrald|n|et|垃圾（口语）|rubbish (informal)|skraldet|ˈskʁalˀ|d silent.|tage skraldet med ned; skraldespand|Kan du tage {skraldet} med ned?|你能把垃圾带下去吗？|Can you take the rubbish down?|spoken|housing
+nabolag|n|et|街区；邻里|neighbourhood|nabolaget, nabolag, nabolagene|ˈnæːboˌlæːˀ|g silent.|et roligt nabolag|Det er et roligt {nabolag} med mange børnefamilier.|这是一个有很多带孩子家庭的安静街区。|It's a quiet neighbourhood with lots of families.||housing
+kvarter|n|et|街区；一刻钟|district, area; quarter of an hour|kvarteret, kvarterer, kvartererne|kvaˈteɐ̯ˀ|Stress on -ter. 'Et kvarter' also means 15 minutes.|i kvarteret; om et kvarter|Der er mange caféer i {kvarteret}.|这个街区有很多咖啡馆。|There are lots of cafés in the area.||housing
+vej|n|en|路；道路|road; way|vejen, veje, vejene|ˈvɑjˀ|Stød.|på vej hjem; spørge om vej|Jeg er på {vej} hjem nu.|我现在在回家的路上。|I'm on my way home now.||transport
+hjørne|n|et|角落；拐角|corner|hjørnet, hjørner, hjørnerne|ˈjœɐ̯nə|hj is [j].|på hjørnet; rundt om hjørnet|Bageriet ligger lige på {hjørnet}.|面包店就在拐角处。|The bakery is right on the corner.||daily-life
+torv|n|et|广场|square, market place|torvet, torve, torvene|ˈtɒːˀw|v is [w].|på torvet; Gammeltorv|Vi mødes på {torvet} klokken to.|我们两点在广场见。|Let's meet at the square at two.||daily-life
+sø|n|en|湖|lake|søen, søer, søerne|ˈsøˀ|Stød.|ved søen; Søerne i København|Vi løber rundt om {Søerne} hver søndag.|我们每周日绕着湖跑步。|We run around the Lakes every Sunday.||leisure
+havn|n|en|港口|harbour, port|havnen, havne, havnene|ˈhɑwˀn|v is [w].|ved havnen; havnebad|Vi går en tur langs {havnen}.|我们沿着港口散步。|We take a walk along the harbour.||leisure
+bro|n|en|桥|bridge|broen, broer, broerne|ˈbʁoˀ||over broen; Knippelsbro|Cykl over {broen} og drej til højre.|骑过桥然后右转。|Cycle over the bridge and turn right.||transport
+station|n|en|车站|station|stationen, stationer, stationerne|staˈɕoːˀn|ti is [ɕ]: sta-SHOHN.|på stationen; nærmeste station|Hvor er den nærmeste {station}?|最近的车站在哪里？|Where's the nearest station?||transport
+stoppested|n|et|公交站|bus stop|stoppestedet, stoppesteder, stoppestederne|ˈstʌbəˌsdeð||ved stoppestedet|Bussen holder ved {stoppestedet} lige her.|公交车就在这儿的站停。|The bus stops at the stop right here.||transport
+perron|n|en|站台|platform|perronen, perroner, perronerne|pʰaˈʁʌŋ|Pronounced as in French: pa-RONG.|på perronen; spor og perron|Vent på {perronen}, toget kommer snart.|在站台等着，火车很快就来。|Wait on the platform, the train is coming soon.||transport
+rejsekort|n|et|交通卡|Rejsekort (travel card)|rejsekortet, rejsekort, rejsekortene|ˈʁɑjsəˌkʰɒːt||tjekke ind med rejsekort; fylde rejsekort op|Mit {rejsekort} skal fyldes op.|我的交通卡要充值了。|My travel card needs topping up.||transport
+lufthavn|n|en|机场|airport|lufthavnen, lufthavne, lufthavnene|ˈlɔftˌhɑwˀn|u is [ɔ].|køre til lufthavnen|Metroen kører direkte til {lufthavnen}.|地铁直达机场。|The Metro goes straight to the airport.||transport,travel
+trafik|n|en|交通|traffic|trafikken|tʁaˈfik|Stress on -fik.|meget trafik; trafikken i myldretiden|Der er meget {trafik} om morgenen.|早上交通很拥挤。|There's a lot of traffic in the morning.||transport
+cykelsti|n|en|自行车道|cycle lane|cykelstien, cykelstier, cykelstierne|ˈsykl̩ˌstiˀ||på cykelstien|Hold til højre på {cykelstien}.|在自行车道上靠右骑。|Keep to the right in the cycle lane.||transport
+lyskryds|n|et|红绿灯路口|traffic lights (junction)|lyskrydset, lyskryds, lyskrydsene|ˈlyːsˌkʰʁys||ved lyskrydset; holde for rødt i lyskrydset|Drej til venstre ved {lyskrydset}.|在红绿灯路口左转。|Turn left at the traffic lights.||transport
+retning|n|en|方向|direction|retningen, retninger, retningerne|ˈʁɛtneŋ||i retning af; den rigtige retning|Kører bussen i {retning} af Valby?|这辆公交是往 Valby 方向开的吗？|Is the bus going in the direction of Valby?||transport
+bager|n|en|面包店；面包师|bakery; baker|bageren, bagere, bagerne|ˈbæːjɐ|g is [j].|gå til bageren; hos bageren|Jeg henter rundstykker hos {bageren}.|我去面包店买小面包。|I'll get bread rolls from the bakery.||shopping,food
+apotek|n|et|药店|pharmacy|apoteket, apoteker, apotekerne|apoˈteːˀk|Stress on -tek.|på apoteket; hente medicin på apoteket|Du kan hente medicinen på {apoteket}.|你可以去药店取药。|You can pick up the medicine at the pharmacy.||health,shopping
+bibliotek|n|et|图书馆|library|biblioteket, biblioteker, bibliotekerne|bibli̯oˈteːˀk|Stress on -tek.|låne bøger på biblioteket|Jeg læser tit på {biblioteket}.|我经常在图书馆学习。|I often study at the library.||education
+børnehave|n|en|幼儿园|kindergarten|børnehaven, børnehaver, børnehaverne|ˈbœɐ̯nəˌhæːvə||gå i børnehave; hente i børnehaven|Hun henter sin søn i {børnehaven} klokken fire.|她四点去幼儿园接儿子。|She picks up her son from kindergarten at four.||education,family
+vuggestue|n|en|托儿所|nursery (0-3 years)|vuggestuen, vuggestuer, vuggestuerne|ˈvɔɡ̊əˌstuːə||komme i vuggestue|Vores datter starter i {vuggestue} i august.|我们女儿八月开始上托儿所。|Our daughter starts nursery in August.||education,family
+sygehus|n|et|医院|hospital|sygehuset, sygehuse, sygehusene|ˈsyːəˌhuˀs|g silent.|på sygehuset; blive indlagt på sygehuset|Hun ligger på {sygehuset} med en brækket arm.|她因为手臂骨折住在医院。|She's in hospital with a broken arm.||health
+hospital|n|et|医院|hospital|hospitalet, hospitaler, hospitalerne|hospiˈtæːˀl|Stress on -tal.|på hospitalet; Rigshospitalet|Hun arbejder som sygeplejerske på {hospitalet}.|她在医院当护士。|She works as a nurse at the hospital.||health
+tandlæge|n|en|牙医|dentist|tandlægen, tandlæger, tandlægerne|ˈtanˌlɛːjə|d silent.|gå til tandlæge|Jeg skal til {tandlæge} på fredag.|我周五要去看牙医。|I'm going to the dentist on Friday.||health
+posthus|n|et|邮局|post office|posthuset, posthuse, posthusene|ˈpʌstˌhuˀs||på posthuset|Der er næsten ingen {posthuse} tilbage.|几乎没有邮局了。|There are almost no post offices left.||public-services
+pakke|n|en|包裹|parcel, package|pakken, pakker, pakkerne|ˈpaɡ̊ə||sende en pakke; hente en pakke|Min {pakke} er blevet forsinket.|我的包裹延误了。|My parcel has been delayed.||shopping
+fabrik|n|en|工厂|factory|fabrikken, fabrikker, fabrikkerne|faˈbʁik|Stress on -brik.|arbejde på en fabrik|Han har arbejdet på en {fabrik} i ti år.|他在工厂工作了十年。|He's worked in a factory for ten years.||work

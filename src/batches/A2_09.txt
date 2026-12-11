@@ -1,0 +1,69 @@
+# A2 more verbs and particle verbs
+tage med|v||带上；一起去|to bring; to come along|tager med, tog med, taget med|ˈtʰæːˀ ˈmɛ|tage often [ˈtʰæːˀ].|tage noget med; tage med til|Vil du {tage} {med} til stranden?|你想一起去海滩吗？|Do you want to come along to the beach?||social
+tage af sted|v||出发|to set off, to leave|tager af sted, tog af sted, taget af sted|ˈtʰæːˀ a ˈsdeð||tage af sted tidligt|Vi {tager} {af} {sted} klokken syv.|我们七点出发。|We're setting off at seven.||travel
+tage hjem|v||回家|to go home|tager hjem, tog hjem, taget hjem|ˈtʰæːˀ ˈjɛmˀ||tage hjem fra arbejde|Jeg {tager} {hjem} nu, jeg er træt.|我现在回家了，我累了。|I'm going home now, I'm tired.||daily-life
+tage på|v||穿上|to put on (clothes)|tager på, tog på, taget på|ˈtʰæːˀ ˈpʰɔ||tage jakke på; tage sko på|{Tag} en jakke {på}, det er koldt.|穿件外套，外面冷。|Put a jacket on, it's cold.||daily-life
+tage af|v||脱下|to take off (clothes)|tager af, tog af, taget af|ˈtʰæːˀ ˈæː||tage skoene af|Du må gerne {tage} skoene {af}.|你可以脱鞋。|You can take your shoes off.||daily-life,culture
+tage fejl|v||弄错；搞错|to be wrong, to be mistaken|tager fejl, tog fejl, taget fejl|ˈtʰæːˀ ˈfɑjˀl||tage fejl af|Undskyld, jeg {tog} {fejl}.|对不起，我搞错了。|Sorry, I was wrong.||daily-life
+tage imod|v||接受；接待|to accept; to receive|tager imod, tog imod, taget imod|ˈtʰæːˀ iˈmoðˀ|Stress on -mod.|tage imod et tilbud; tage imod gæster|{Tager} I {imod} kontanter?|你们收现金吗？|Do you accept cash?||shopping
+tage sig af|v||照顾；处理|to take care of|tager sig af, tog sig af, taget sig af|ˈtʰæːˀ sɑj ˈæː||tage sig af børnene|Jeg {tager} {mig} {af} det.|我来处理。|I'll take care of it.||daily-life
+komme an på|v||取决于|to depend on|kommer an på, kom an på, kommet an på|ˈkʰʌmə ˈan pʰɔ|Stress on an.|det kommer an på|Det {kommer} {an} {på} vejret.|这取决于天气。|It depends on the weather.||argumentation
+komme ind|v||进来|to come in|kommer ind, kom ind, kommet ind|ˈkʰʌmə ˈen||kom indenfor!|{Kom} {ind}, døren er åben!|进来吧，门开着！|Come in, the door's open!||social
+komme forbi|v||顺便过来|to drop by|kommer forbi, kom forbi, kommet forbi|ˈkʰʌmə fɒˈbiˀ|Stress on -bi.|komme forbi til kaffe|Du er velkommen til at {komme} {forbi}.|欢迎你随时过来坐坐。|You're welcome to drop by.||social
+komme i gang|v||开始|to get started|kommer i gang, kom i gang, kommet i gang|ˈkʰʌmə i ˈɡɑŋˀ||komme i gang med noget|Nu må vi {komme} {i} {gang}.|我们现在得开始了。|We need to get started now.||work
+komme overens|v||相处融洽|to get along|kommer overens, kom overens, kommet overens|ˈkʰʌmə ɒwɐˈeːˀns||komme godt overens med|Jeg {kommer} godt {overens} med mine kolleger.|我和同事们相处得很好。|I get on well with my colleagues.||social,work
+gå i gang|v||开始着手|to start (on something)|går i gang, gik i gang, gået i gang|ˈɡɔːˀ i ˈɡɑŋˀ||gå i gang med|Vi {går} {i} {gang} med maden nu.|我们现在开始做饭。|We're starting on the food now.||daily-life
+gå ud|v||出去（娱乐）；熄灭|to go out|går ud, gik ud, gået ud|ˈɡɔːˀ ˈuðˀ||gå ud og spise; gå i byen|Skal vi {gå} {ud} og spise i aften?|我们今晚出去吃饭好吗？|Shall we go out to eat tonight?||social
+gå i seng|v||上床睡觉|to go to bed|går i seng, gik i seng, gået i seng|ˈɡɔːˀ i ˈsɛŋˀ||gå tidligt i seng|Jeg {går} {i} {seng} klokken elleve.|我十一点上床睡觉。|I go to bed at eleven.||daily-life
+gå i stå|v||停住；卡住|to stop, to stall|går i stå, gik i stå, gået i stå|ˈɡɔːˀ i ˈsdɔˀ||samtalen gik i stå|Uret er {gået} {i} {stå}.|钟停了。|The clock has stopped.||daily-life
+holde op|v||停止|to stop|holder op, holdt op, holdt op|ˈhʌlə ˈʌb|ld is [l].|holde op med at; det holder op med at regne|Hvornår {holder} det {op} med at regne?|雨什么时候停？|When will it stop raining?||daily-life
+holde fri|v||休息；放假|to take time off|holder fri, holdt fri, holdt fri|ˈhʌlə ˈfʁiˀ||holde fri i morgen|Jeg {holder} {fri} på fredag.|我周五休息。|I'm taking Friday off.||work
+holde pause|v||休息一下|to take a break|holder pause, holdt pause, holdt pause|ˈhʌlə ˈpʰɑwsə|au is [ɑw].|holde en kort pause|Skal vi {holde} {pause} nu?|我们现在休息一下好吗？|Shall we take a break now?||work
+holde af|v||喜欢；爱|to be fond of|holder af, holdt af, holdt af|ˈhʌlə ˈæː||holde af nogen|Jeg {holder} meget {af} min kat.|我很喜欢我的猫。|I'm very fond of my cat.||emotions
+holde øje med|v||留意；看着|to keep an eye on|holder øje med, holdt øje med, holdt øje med|ˈhʌlə ˈʌjə mɛ||holde øje med børnene|Kan du {holde} {øje} {med} børnene?|你能看着孩子们吗？|Can you keep an eye on the children?||family
+sætte sig|v||坐下|to sit down|sætter sig, satte sig, sat sig|ˈsɛdə sɑj||sætte sig ned; sæt dig!|Vil du ikke {sætte} {dig}?|你不坐下吗？|Won't you sit down?||social
+sætte|v||放；设置|to put, to place, to set|sætter, satte, sat|ˈsɛdə|tt is unaspirated [d].|sætte noget på plads; sætte i gang|Du kan {sætte} cyklen i gården.|你可以把自行车放在院子里。|You can put the bike in the courtyard.||daily-life
+lægge|v||放（平放）；铺|to lay, to put (lying)|lægger, lagde, lagt|ˈlɛɡ̊ə|Past lagde [ˈlæːə].|lægge noget på bordet; lægge sig|Jeg {lagde} nøglerne på bordet.|我把钥匙放在桌子上。|I put the keys on the table.||daily-life
+lægge sig|v||躺下|to lie down|lægger sig, lagde sig, lagt sig|ˈlɛɡ̊ə sɑj||lægge sig i sengen; lægge sig til at sove|Jeg {lægger} {mig} lidt, jeg har hovedpine.|我躺一会儿，我头疼。|I'm going to lie down for a bit, I've got a headache.||health
+ligge|v||躺；位于|to lie; to be located|ligger, lå, ligget|ˈleɡ̊ə|i is [e]; past lå [ˈlɔˀ].|ligge i sengen; ligge ved siden af|Bageriet {ligger} lige ved siden af.|面包店就在旁边。|The bakery is right next door.||daily-life
+stå|v||站；位于；写着|to stand; to be (written)|står, stod, stået|ˈsdɔˀ||stå op; der står ...; stå i kø|Hvad {står} der på skiltet?|牌子上写着什么？|What does the sign say?||daily-life
+sidde|v||坐；在（某处）|to sit; to be (located)|sidder, sad, siddet|ˈseðə|Soft d; past sad [ˈsað].|sidde ned; sidde fast|Jeg {sidder} i toget nu.|我现在在火车上。|I'm on the train now.||daily-life
+sidde fast|v||卡住；被困|to be stuck|sidder fast, sad fast, siddet fast|ˈseðə ˈfasd||sidde fast i trafikken|Vi {sidder} {fast} i trafikken.|我们堵在路上了。|We're stuck in traffic.||transport
+hænge|v||挂|to hang|hænger, hang, hængt|ˈhɛŋə||hænge op; hænge ud (spoken)|Jakken {hænger} i entréen.|外套挂在门厅里。|The jacket's hanging in the hall.||housing
+hænge ud|v||闲逛；一起玩|to hang out|hænger ud, hængte ud, hængt ud|ˈhɛŋə ˈuðˀ||hænge ud med vennerne|Vi {hænger} bare {ud} derhjemme i aften.|我们今晚就在家里待着。|We're just hanging out at home tonight.|spoken|social
+vise|v||展示；给…看|to show|viser, viste, vist|ˈviːsə||vise vej; vise frem|Kan du {vise} mig vej til stationen?|你能告诉我去车站怎么走吗？|Can you show me the way to the station?||daily-life
+få|v||得到；可以；让|to get, to receive; to have (something done)|får, fik, fået|ˈfɔˀ|Past fik [ˈfek].|få et job; få besøg; få lov til|Jeg {fik} en gave af min kollega.|我收到了同事送的礼物。|I got a present from my colleague.||daily-life
+få lov til|phr||被允许|to be allowed to|får lov til, fik lov til, fået lov til|ˈfɔˀ ˈlʌwˀ te|lov is [ˈlʌwˀ].|få lov til at|Får man {lov} {til} at have kat her?|这里可以养猫吗？|Are you allowed to have a cat here?||housing
+hjælpe|v||帮助|to help|hjælper, hjalp, hjulpet|ˈjɛlbə|hj is [j].|hjælpe med; hjælpe nogen|Kan du {hjælpe} mig med at flytte på lørdag?|你周六能帮我搬家吗？|Can you help me move on Saturday?||social
+bære|v||搬；携带；穿戴|to carry; to wear|bærer, bar, båret|ˈbɛːɐ||bære en kasse; bære briller|Kan du hjælpe mig med at {bære} sofaen?|你能帮我抬沙发吗？|Can you help me carry the sofa?||daily-life
+trække|v||拉；吸引|to pull; to draw|trækker, trak, trukket|ˈtʁaɡ̊ə|æ is [a] after r.|trække vejret; det trækker|Han {trak} cyklen op ad bakken.|他把自行车推上了坡。|He pushed the bike up the hill.||daily-life
+trække vejret|v||呼吸|to breathe|trækker vejret, trak vejret, trukket vejret|ˈtʁaɡ̊ə ˈvɛɐ̯ˀʌð||trække vejret dybt|{Træk} {vejret} dybt og slap af.|深呼吸，放松。|Take a deep breath and relax.||health
+skubbe|v||推|to push|skubber, skubbede, skubbet|ˈskɔbə||skubbe til nogen; skubbe døren op|Du skal {skubbe} døren, ikke trække.|门要推，不是拉。|You have to push the door, not pull.||daily-life
+falde|v||掉下；摔倒；下降|to fall|falder, faldt, faldet|ˈfalə|d silent.|falde ned; falde i søvn; priserne falder|Jeg {faldt} på cyklen i går.|我昨天骑车摔倒了。|I fell off my bike yesterday.||daily-life
+falde i søvn|v||睡着|to fall asleep|falder i søvn, faldt i søvn, faldet i søvn|ˈfalə i ˈsœwˀn|søvn is [ˈsœwˀn].|falde i søvn foran tv'et|Jeg {faldt} {i} {søvn} i toget.|我在火车上睡着了。|I fell asleep on the train.||daily-life
+drømme|v||做梦；梦想|to dream|drømmer, drømte, drømt|ˈdʁœmə||drømme om|Jeg {drømmer} om at bo ved vandet.|我梦想住在水边。|I dream of living by the water.||emotions
+smile|v||微笑|to smile|smiler, smilede, smilet|ˈsmiːlə||smile til nogen|Hun {smilede} til mig i bussen.|她在公交车上对我笑了。|She smiled at me on the bus.||social
+grine|v||笑|to laugh|griner, grinede, grinet|ˈɡʁiːnə||grine af noget; grine højt|Vi {grinede} hele aftenen.|我们笑了一整晚。|We laughed all evening.||social
+græde|v||哭|to cry|græder, græd, grædt|ˈɡʁɛːðə|Soft d.|begynde at græde|Babyen {græder}, fordi den er sulten.|宝宝饿了在哭。|The baby's crying because it's hungry.||family
+råbe|v||喊叫|to shout|råber, råbte, råbt|ˈʁɔːbə||råbe højt; råbe ad nogen|Du behøver ikke at {råbe}, jeg kan godt høre dig.|你不用喊，我听得见。|You don't need to shout, I can hear you.||social
+hviske|v||低语|to whisper|hvisker, hviskede, hvisket|ˈveskə|h silent.|hviske til nogen|Hun {hviskede} noget til sin veninde.|她对朋友低声说了些什么。|She whispered something to her friend.||social
+kalde|v||叫；称呼|to call|kalder, kaldte, kaldt|ˈkʰalə|d silent.|kalde nogen noget; kaldes|Hvad {kalder} man det på dansk?|这个用丹麦语怎么说？|What do you call that in Danish?||education
+stave|v||拼写|to spell|staver, stavede, stavet|ˈsdæːvə||hvordan staver man ...?|Hvordan {staver} man dit efternavn?|你的姓怎么拼？|How do you spell your surname?||education
+tælle|v||数|to count|tæller, talte, talt|ˈtʰɛlə|Past talte [ˈtʰæːldə].|tælle til ti; tælle penge|Hun {talte} pengene to gange.|她数了两遍钱。|She counted the money twice.||daily-life
+regne#2|v||计算|to calculate|regner, regnede, regnet|ˈʁɑjnə||regne ud; regne med (= count on)|Kan du {regne} ud, hvad vi skylder?|你能算出我们欠多少吗？|Can you work out what we owe?||economy
+regne med|v||指望；预计|to count on; to expect|regner med, regnede med, regnet med|ˈʁɑjnə mɛ||regne med nogen; jeg regner med at|Jeg {regner} {med} at være færdig i maj.|我预计五月完成。|I expect to be finished in May.||argumentation
+skylde|v||欠|to owe|skylder, skyldte, skyldt|ˈskylə|d silent.|skylde nogen penge|Hvor meget {skylder} jeg dig?|我欠你多少钱？|How much do I owe you?||economy
+dele|v||分享；分|to share; to divide|deler, delte, delt|ˈdeːlə||dele regningen; dele lejlighed|Skal vi {dele} regningen?|我们 AA 吧？|Shall we split the bill?||social,economy
+samle|v||收集；聚集|to collect, to gather|samler, samlede, samlet|ˈsamlə||samle ind; samle på frimærker|Vi {samler} penge ind til en gave.|我们在凑钱买礼物。|We're collecting money for a present.||social
+følge|v||跟随；陪同；关注|to follow; to accompany|følger, fulgte, fulgt|ˈføljə|g is [j]; past fulgte [ˈfuldə].|følge med; følge nogen hjem|Jeg {følger} dig hen til stationen.|我送你到车站。|I'll walk you to the station.||social
+følge med|v||跟上；关注|to keep up; to follow (news)|følger med, fulgte med, fulgt med|ˈføljə ˈmɛ||følge med i nyhederne|Jeg kan ikke {følge} {med}, når de taler hurtigt.|他们说得快时我跟不上。|I can't keep up when they talk fast.||education,news
+mærke|v||感觉到；注意到|to feel, to notice|mærker, mærkede, mærket|ˈmæɐ̯kə||mærke kulden; kan du mærke det?|Jeg kan {mærke}, at mit dansk bliver bedre.|我能感觉到我的丹麦语在进步。|I can feel my Danish getting better.||education
+lugte|v||闻；有…的气味|to smell|lugter, lugtede, lugtet|ˈlɔɡdə|u is [ɔ].|lugte godt; lugte af|Det {lugter} dejligt af nybagt brød.|闻起来有新鲜面包的香味。|It smells lovely of fresh bread.||food
+lyde|v||听起来|to sound|lyder, lød, lydt|ˈlyːðə|Soft d; past lød [ˈløðˀ].|det lyder godt; lyde som|Det {lyder} som en god plan.|听起来是个好计划。|That sounds like a good plan.||argumentation
+ligne|v||像|to look like, to resemble|ligner, lignede, lignet|ˈliːnə|g silent.|ligne nogen; det ligner regn|Du {ligner} din mor.|你长得像你妈妈。|You look like your mother.||family
+passe på|v||小心；照顾|to look out; to take care of|passer på, passede på, passet på|ˈpasə ˈpʰɔ||pas på!; passe på sig selv|{Pas} {på}, der kommer en cykel!|小心，有自行车过来！|Watch out, there's a bike coming!||daily-life
+klare|v||应付；处理好|to manage, to cope|klarer, klarede, klaret|ˈklɑːɑ||klare sig; klare det; flot klaret|Tror du, du kan {klare} det alene?|你觉得你一个人能搞定吗？|Do you think you can manage on your own?||daily-life
+klare sig|v||过得去；表现|to get by, to manage|klarer sig, klarede sig, klaret sig|ˈklɑːɑ sɑj||klare sig godt; klare sig på dansk|Jeg kan {klare} {mig} på dansk i butikker.|我在商店里能用丹麦语应付。|I can get by in Danish in shops.||education
+nyde|v||享受|to enjoy|nyder, nød, nydt|ˈnyːðə|Soft d.|nyde solen; nyde livet|Vi {nyder} det gode vejr.|我们在享受好天气。|We're enjoying the good weather.||leisure
+hade|v||恨；非常讨厌|to hate|hader, hadede, hadet|ˈhæːðə|Soft d.|hade at|Jeg {hader} at stå op, når det er mørkt.|我讨厌在天黑时起床。|I hate getting up when it's dark.||emotions
+foretrække|v||更喜欢|to prefer|foretrækker, foretrak, foretrukket|ˈfɒːɒˌtʁaɡ̊ə||foretrække noget frem for|Jeg {foretrækker} te frem for kaffe.|比起咖啡我更喜欢茶。|I prefer tea to coffee.||emotions

@@ -1,0 +1,63 @@
+# A2 health, body, feelings, people
+syg|adj||生病的|ill, sick|sygt, syge|ˈsyˀ|g silent; stød.|blive syg; melde sig syg|Jeg er {syg} og bliver hjemme i dag.|我病了，今天待在家。|I'm ill and staying at home today.||health
+rask|adj||健康的；痊愈的|well, healthy (not ill)|raskt, raske|ˈʁask||blive rask; god bedring og bliv hurtigt rask|Jeg håber, du snart bliver {rask} igen.|希望你早日康复。|I hope you get well again soon.||health
+melde sig syg|v||请病假|to call in sick|melder sig syg, meldte sig syg, meldt sig syg|ˈmɛlə sɑj ˈsyˀ|ld is [l].|melde sig syg til chefen|Jeg ringer og {melder} {mig} {syg}.|我打电话请病假。|I'll call and report sick.||health,work
+ondt|adv||疼|pain, hurt (in 'have ondt')|(have ondt i ...)|ˈunˀt|o is [u]; d silent.|have ondt i hovedet; gøre ondt|Jeg har {ondt} i ryggen.|我背疼。|My back hurts.||health
+gøre ondt|v||疼；伤害|to hurt|gør ondt, gjorde ondt, gjort ondt|ˈɡœɐ̯ ˈunˀt||det gør ondt|Det {gør} {ondt}, når jeg går.|我走路的时候会疼。|It hurts when I walk.||health
+hovedpine|n|en|头疼|headache|hovedpinen|ˈhoːəðˌpʰiːnə|hoved is [ˈhoːəð].|have hovedpine|Jeg har haft {hovedpine} hele dagen.|我头疼了一整天。|I've had a headache all day.||health
+feber|n|en|发烧|fever, temperature|feberen|ˈfeːˀbɐ||have feber; høj feber|Han har 39 i {feber}.|他发烧三十九度。|He has a temperature of 39.||health
+forkølet|adj||感冒的|having a cold|forkølet, forkølede|fɒˈkʰøːˀləð|Final -et is [əð].|blive forkølet; være forkølet|Jeg er blevet {forkølet}.|我感冒了。|I've caught a cold.||health
+hoste|v||咳嗽|to cough|hoster, hostede, hostet|ˈhoːsdə||hoste meget|Jeg har {hostet} i en uge nu.|我已经咳了一个星期了。|I've been coughing for a week now.||health
+medicin|n|en|药|medicine|medicinen|mediˈsiːˀn|Stress on -cin.|tage medicin; recept på medicin|Husk at tage din {medicin}.|记得吃药。|Remember to take your medicine.||health
+pille|n|en|药片|pill, tablet|pillen, piller, pillerne|ˈpʰelə|i is [e].|tage en pille; p-piller|Tag to {piller} efter maden.|饭后吃两片。|Take two tablets after meals.||health
+recept|n|en|处方|prescription|recepten, recepter, recepterne|ʁeˈsɛbt|Stress on -cept.|få en recept; på recept|Lægen sendte en {recept} til apoteket.|医生把处方发到了药店。|The doctor sent a prescription to the pharmacy.||health
+tid|n|en|时间；预约|time; appointment|tiden, tider, tiderne|ˈtiðˀ|Final d is soft.|bestille tid; have tid; til tiden|Jeg skal bestille {tid} hos lægen.|我要预约看医生。|I need to book an appointment with the doctor.||health,daily-life
+sundhedskort|n|et|医保卡（黄卡）|health insurance card ('yellow card')|sundhedskortet, sundhedskort, sundhedskortene|ˈsɔnheðsˌkʰɒːt||vise sit sundhedskort|Husk dit {sundhedskort}, når du går til lægen.|看医生时记得带医保卡。|Remember your health card when you go to the doctor.||health,public-services
+krop|n|en|身体|body|kroppen, kroppe, kroppene|ˈkʰʁʌb||hele kroppen; lytte til sin krop|Det er vigtigt at lytte til sin {krop}.|倾听自己身体的信号很重要。|It's important to listen to your body.||health
+ryg|n|en|背|back|ryggen, rygge, ryggene|ˈʁœɡ|y is [œ].|have ondt i ryggen|Jeg har ondt i {ryggen} efter flytningen.|搬家后我背疼。|My back hurts after the move.||health
+mave|n|en|肚子；胃|stomach, tummy|maven, maver, maverne|ˈmæːvə||have ondt i maven|Jeg har lidt ondt i {maven}.|我肚子有点疼。|I have a bit of a stomach ache.||health
+hals|n|en|喉咙；脖子|throat; neck|halsen, halse, halsene|ˈhalˀs||have ondt i halsen|Jeg har ondt i {halsen} og kan næsten ikke tale.|我喉咙疼，几乎说不了话。|I have a sore throat and can barely talk.||health
+tand|n|en|牙齿|tooth|tanden, tænder, tænderne|ˈtʰanˀ|d silent; plural tænder [ˈtʰɛnɐ].|børste tænder; have ondt i en tand|Husk at børste {tænder}.|记得刷牙。|Remember to brush your teeth.||health
+øje|n|et|眼睛|eye|øjet, øjne, øjnene|ˈʌjə|ø is [ʌ] before j.|åbne øjnene; holde øje med|Kan du holde {øje} med min taske?|你能帮我看一下包吗？|Can you keep an eye on my bag?||health
+øre|n|et|耳朵|ear|øret, ører, ørerne|ˈøːɐ||have ondt i øret|Barnet har ondt i {øret}.|孩子耳朵疼。|The child has earache.||health
+fod|n|en|脚|foot|foden, fødder, fødderne|ˈfoðˀ|Soft d.|gå til fods; have kolde fødder|Jeg går til {fods} på arbejde.|我走路去上班。|I walk to work.||health,transport
+træt|adj||累的|tired|træt, trætte|ˈtʁat|æ is [a] after r.|træt af; dødtræt|Jeg er {træt} af regnen.|我受够了下雨。|I'm tired of the rain.||emotions,health
+stresset|adj||有压力的|stressed|stresset, stressede|ˈstʁasəð|Final -et is [əð].|føle sig stresset|Mange studerende føler sig {stressede} før eksamen.|很多学生考试前感到压力大。|Many students feel stressed before exams.||emotions,health
+ked af det|phr||难过；伤心|sad, upset|(være ked af det)|ˈkʰeð a ˈde|af is reduced to [a].|være ked af det; ked af at|Hun er {ked} {af} {det}, fordi hun ikke fik jobbet.|她很难过，因为没有得到那份工作。|She's upset because she didn't get the job.||emotions
+sur|adj||生气的；酸的|grumpy, annoyed; sour|surt, sure|ˈsuɐ̯ˀ||sur på nogen; surt vejr|Er du {sur} på mig?|你在生我的气吗？|Are you cross with me?|spoken|emotions
+vred|adj||愤怒的|angry|vredt, vrede|ˈvʁœðˀ|e is [œ] after r; soft d.|blive vred; vred på nogen|Han blev meget {vred}, da han så regningen.|看到账单时他很生气。|He got very angry when he saw the bill.||emotions
+bange|adj||害怕的|afraid, scared|(invariable)|ˈbɑŋə||bange for; være bange|Jeg er {bange} for at cykle i trafikken.|我害怕在车流中骑车。|I'm scared of cycling in traffic.||emotions
+nervøs|adj||紧张的|nervous|nervøst, nervøse|næɐ̯ˈvøˀs|Stress on -vøs.|nervøs for; blive nervøs|Jeg er lidt {nervøs} for jobsamtalen.|我对面试有点紧张。|I'm a bit nervous about the job interview.||emotions,work
+overrasket|adj||惊讶的|surprised|overrasket, overraskede|ˈɒwɐˌʁasgəð||blive overrasket over|Jeg blev {overrasket} over, hvor venlige folk var.|我很惊讶人们这么友好。|I was surprised by how friendly people were.||emotions
+skuffet|adj||失望的|disappointed|skuffet, skuffede|ˈskɔfəð|u is [ɔ].|skuffet over|Jeg er {skuffet} over resultatet.|我对结果很失望。|I'm disappointed with the result.||emotions
+stolt|adj||骄傲的|proud|stolt, stolte|ˈsdʌlˀt||stolt af|Mine forældre er {stolte} af mig.|我父母为我感到骄傲。|My parents are proud of me.||emotions
+ensom|adj||孤独的|lonely|ensomt, ensomme|ˈeːnˌsʌmˀ||føle sig ensom|Det første år følte jeg mig ret {ensom}.|第一年我感到很孤独。|The first year I felt quite lonely.||emotions,social
+bekymret|adj||担心的|worried|bekymret, bekymrede|beˈkʰømˀʁɐð||bekymret for|Jeg er {bekymret} for min eksamen.|我很担心我的考试。|I'm worried about my exam.||emotions
+humør|n|et|心情|mood|humøret|huˈmøɐ̯ˀ|Stress on -mør.|i godt humør; dårligt humør|Hun er i godt {humør} i dag.|她今天心情很好。|She's in a good mood today.||emotions
+følelse|n|en|感觉；情感|feeling|følelsen, følelser, følelserne|ˈføːləlsə||en god følelse; vise sine følelser|Jeg har en god {følelse} omkring det.|我对这件事有好的预感。|I have a good feeling about it.||emotions
+venlig|adj||友好的|kind, friendly|venligt, venlige|ˈvɛnli|g silent.|venlig over for; venlig hilsen|Medarbejderne var meget {venlige}.|员工们非常友好。|The staff were very friendly.||social
+sød|adj||可爱的；甜的；善良的|sweet, kind, nice|sødt, søde|ˈsøðˀ|Soft d.|en sød pige; det var sødt af dig|Det var {sødt} af dig at hjælpe.|你帮忙真是太好了。|That was sweet of you to help.|spoken|social
+flink|adj||友善的|nice, kind|flinkt, flinke|ˈfleŋk|i is [e].|flink over for|Mine kolleger er virkelig {flinke}.|我的同事们真的很友善。|My colleagues are really nice.|spoken|social,work
+sjov|adj||好玩的；有趣的|fun; funny|sjovt, sjove|ˈɕʌw|sj is [ɕ].|have det sjovt; det er sjovt|Vi havde det rigtig {sjovt} til festen.|我们在派对上玩得很开心。|We had a really fun time at the party.||social
+kedelig|adj||无聊的|boring|kedeligt, kedelige|ˈkʰeːðli|Soft d; final g silent.|en kedelig film; kedeligt vejr|Mødet var lidt {kedeligt}.|会议有点无聊。|The meeting was a bit boring.||social
+spændende|adj||令人兴奋的；有趣的|exciting, interesting|(invariable)|ˈsbɛnənə|nd is [n].|en spændende opgave|Det lyder som et {spændende} job.|这听起来是一份很有意思的工作。|That sounds like an exciting job.||work,social
+interessant|adj||有趣的|interesting|interessant, interessante|entʁəˈsanˀt|Stress on -sant.|en interessant artikel|Det var et {interessant} foredrag.|那是一场有趣的讲座。|It was an interesting talk.||education
+mærkelig|adj||奇怪的|strange, odd|mærkeligt, mærkelige|ˈmæɐ̯kəli|g silent.|det er mærkeligt; en mærkelig lyd|Der kommer en {mærkelig} lyd fra køleskabet.|冰箱里传来奇怪的声音。|There's a strange noise coming from the fridge.||daily-life
+forældre|n|pl|父母|parents|forældrene (plural only)|fɒˈɛldʁɐ|Stress on -æl-.|mine forældre; forældremøde|Mine {forældre} kommer på besøg til jul.|我父母圣诞节来看我。|My parents are visiting at Christmas.||family
+søskende|n|pl|兄弟姐妹|siblings|søskendene (plural only)|ˈsøskənə||har du søskende?|Har du nogen {søskende}?|你有兄弟姐妹吗？|Do you have any siblings?||family
+kæreste|n|en|男朋友；女朋友|boyfriend, girlfriend, partner|kæresten, kærester, kæresterne|ˈkʰɛːɐsdə||min kæreste; få en kæreste|Min {kæreste} er fra Aalborg.|我的对象来自奥尔堡。|My partner is from Aalborg.||family,social
+bedsteforældre|n|pl|祖父母；外祖父母|grandparents|bedsteforældrene (plural only)|ˈbɛsdəfɒˌɛldʁɐ|ds is [s].|besøge bedsteforældrene|Børnene er hos deres {bedsteforældre} i weekenden.|孩子们周末在祖父母家。|The children are at their grandparents' at the weekend.||family
+fætter|n|en|堂（表）兄弟|cousin (male)|fætteren, fætre, fætrene|ˈfɛdɐ||min fætter|Min {fætter} bor i Aarhus.|我表哥住在奥胡斯。|My cousin lives in Aarhus.||family
+kusine|n|en|堂（表）姐妹|cousin (female)|kusinen, kusiner, kusinerne|kʰuˈsiːnə|Stress on -si-.|min kusine|Jeg skal til min {kusines} bryllup.|我要去参加表妹的婚礼。|I'm going to my cousin's wedding.||family
+veninde|n|en|女性朋友|female friend|veninden, veninder, veninderne|vɛnˈenə|Stress on -in-.|min bedste veninde|Jeg skal i biografen med en {veninde}.|我要和一个闺蜜去看电影。|I'm going to the cinema with a friend.||social
+kollega|n|en|同事|colleague|kollegaen, kolleger / kollegaer|kʰoˈleːɡa|Stress on -le-.|en ny kollega; mine kolleger|Mine {kolleger} spiser frokost sammen hver dag.|我的同事们每天一起吃午饭。|My colleagues have lunch together every day.||work
+chef|n|en|老板；上司|boss, manager|chefen, chefer, cheferne|ˈɕɛːˀf|ch is [ɕ].|min chef; tale med chefen|Jeg skal tale med min {chef} om ferie.|我要和老板谈休假的事。|I need to talk to my boss about holiday.||work
+gæst|n|en|客人|guest|gæsten, gæster, gæsterne|ˈɡɛsd||have gæster; være gæst|Vi får {gæster} i aften.|我们今晚有客人。|We're having guests tonight.||social
+voksen|n|en|成年人|adult|den voksne, voksne, de voksne|ˈvʌksn̩|-en reduced.|to voksne og to børn|Billetten koster 24 kr. for {voksne}.|成人票价 24 克朗。|The ticket costs 24 kroner for adults.||family
+ældre|adj||年长的；较老的|older; elderly|(comparative of gammel)|ˈɛldʁɐ||ældre mennesker; min ældre bror|Der bor mest {ældre} mennesker i opgangen.|这栋楼里住的大多是老年人。|Mostly elderly people live in this block.||society
+fødselsdag|n|en|生日|birthday|fødselsdagen, fødselsdage, fødselsdagene|ˈføːsl̩sˌdæːˀ|d in føds- silent; g silent.|tillykke med fødselsdagen; holde fødselsdag|Hvornår har du {fødselsdag}?|你什么时候过生日？|When is your birthday?||culture,social
+bryllup|n|et|婚礼|wedding|brylluppet, bryllupper, brylluperne|ˈbʁœlɔb||holde bryllup; til bryllup|De holder {bryllup} til sommer.|他们夏天办婚礼。|They're getting married in the summer.||culture,family
+gift|adj||已婚的|married|gift, gifte|ˈɡift||være gift med; blive gift|Er du {gift}?|你结婚了吗？|Are you married?||family
+skilt|adj||离婚的|divorced|skilt, skilte|ˈskelˀt||blive skilt|Hans forældre blev {skilt}, da han var lille.|他小时候父母离婚了。|His parents divorced when he was little.||family
+født|adj||出生的|born|født, fødte|ˈføðˀt|d is soft.|født i; født og opvokset|Jeg er {født} i Beijing.|我出生在北京。|I was born in Beijing.||family
+opvokset|adj||长大的|grown up, raised|opvokset, opvoksede|ˈʌbˌvʌksəð||født og opvokset i|Hun er født og {opvokset} i Odense.|她在欧登塞出生长大。|She was born and raised in Odense.||family

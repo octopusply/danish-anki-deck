@@ -1,0 +1,75 @@
+# A2 adjectives and descriptive words
+nem|adj||容易的；方便的|easy|nemt, nemme|ˈnɛmˀ||det er nemt; nem at bruge|Appen er {nem} at bruge.|这个应用很好用。|The app is easy to use.||daily-life
+svær|adj||难的|difficult, hard|svært, svære|ˈsvɛɐ̯ˀ||det er svært at ...|Det er {svært} at finde en lejlighed.|找公寓很难。|It's hard to find a flat.||daily-life
+let|adj||轻的；容易的|light; easy|let, lette|ˈlɛt||en let taske; det er let|Tasken er heldigvis ret {let}.|幸好包挺轻的。|Luckily the bag is quite light.||daily-life
+tung|adj||重的|heavy|tungt, tunge|ˈtɔŋˀ|u is [ɔ].|tung at bære; en tung dag|Kassen er for {tung} til at bære alene.|箱子太重，一个人搬不动。|The box is too heavy to carry alone.||daily-life
+tyk|adj||厚的；粗的；胖的|thick; fat|tykt, tykke|ˈtʰyk||en tyk bog; tyk sne|Hun læser en {tyk} roman på dansk.|她在读一本厚厚的丹麦语小说。|She's reading a thick novel in Danish.||daily-life
+tynd|adj||薄的；瘦的|thin|tyndt, tynde|ˈtʰønˀ|d silent; y is [ø].|en tynd jakke|Den jakke er for {tynd} til vinteren.|这件夹克冬天穿太薄了。|That jacket is too thin for winter.||shopping,weather
+bred|adj||宽的|wide, broad|bredt, brede|ˈbʁɛðˀ|e is [ɛ] after r; soft d.|en bred vej; et bredt udvalg|Cykelstien er {bred} nok til to.|自行车道够两个人并排骑。|The cycle lane is wide enough for two.||transport
+smal|adj||窄的|narrow|smalt, smalle|ˈsmalˀ||en smal gade|Gaderne i Indre By er meget {smalle}.|内城的街道很窄。|The streets in the inner city are very narrow.||daily-life
+høj|adj||高的；大声的|tall, high; loud|højt, høje|ˈhʌjˀ|ø is [ʌ] before j.|høj musik; høje priser|Musikken er for {høj}.|音乐太吵了。|The music is too loud.||daily-life
+lav|adj||低的；矮的|low; short|lavt, lave|ˈlæːˀv||lav løn; lave priser|Huslejen er {lav}, men lejligheden er lille.|房租低，但公寓很小。|The rent is low, but the flat is small.||housing
+kort#2|adj||短的|short|kort, korte|ˈkʰɒːt||en kort pause; kort tid|Vi holder en {kort} pause.|我们短暂休息一下。|We'll take a short break.||time
+lang|adj||长的|long|langt, lange|ˈlɑŋˀ||lang tid; langt væk|Der er {langt} til stationen herfra.|从这里到车站很远。|It's a long way to the station from here.||daily-life
+fjern|adj||遥远的|distant, remote|fjernt, fjerne|ˈfjæɐ̯ˀn||det fjerne Østen; fjern familie|Vi har {fjern} familie i Canada.|我们在加拿大有远亲。|We have distant relatives in Canada.||family
+nær|adj||近的|near, close|nært, nære|ˈnɛɐ̯ˀ||i nærheden; en nær ven|Han er en {nær} ven af familien.|他是这家人的好朋友。|He's a close friend of the family.||social
+i nærheden|phr||在附近|nearby|(fixed expression)|i ˈnɛɐ̯ˌheðˀn̩||i nærheden af|Er der et apotek {i} {nærheden}?|附近有药店吗？|Is there a pharmacy nearby?||daily-life
+tæt|adj||紧密的；靠近的|close; dense|tæt, tætte|ˈtʰɛt||tæt på; tæt trafik|Vi bor {tæt} på Metroen.|我们住得离地铁很近。|We live close to the Metro.||housing,transport
+fuld|adj||满的；喝醉的|full; drunk|fuldt, fulde|ˈfulˀ|d silent.|fuld af; blive fuld|Bussen var helt {fuld} i morges.|今天早上公交车完全挤满了。|The bus was completely full this morning.||transport
+tom|adj||空的|empty|tomt, tomme|ˈtʰʌmˀ||en tom lejlighed; løbe tom|Køleskabet er helt {tomt}.|冰箱完全空了。|The fridge is completely empty.||housing
+ren|adj||干净的|clean|rent, rene|ˈʁɛːˀn|e is [ɛː] after r.|rent tøj; holde rent|Køkkenet skal være {rent}, før vi går.|我们走之前厨房要打扫干净。|The kitchen must be clean before we leave.||housing
+beskidt|adj||脏的|dirty|beskidt, beskidte|beˈskit|Stress on -skidt; d silent.|beskidt tøj|Mit tøj er helt {beskidt} efter turen.|走了一趟我的衣服全脏了。|My clothes are completely dirty after the trip.||housing
+våd|adj||湿的|wet|vådt, våde|ˈvɔðˀ|Soft d.|blive våd; våde sko|Jeg blev helt {våd} på vej hjem.|回家路上我全身湿透了。|I got soaked on the way home.||weather
+tør|adj||干的|dry|tørt, tørre|ˈtœɐ̯ˀ||tørt vejr; tørre tøj|Er tøjet {tørt} endnu?|衣服干了吗？|Are the clothes dry yet?||weather,housing
+stille|adj||安静的|quiet, calm|(invariable)|ˈsdelə|i is [e].|et stille kvarter; være stille|Det er et {stille} kvarter om aftenen.|这个街区晚上很安静。|It's a quiet area in the evening.||housing
+larm|n|en|噪音|noise|larmen|ˈlɑːˀm||meget larm; larme|Der er meget {larm} fra byggepladsen.|工地噪音很大。|There's a lot of noise from the building site.||housing
+roligt|adv||平静地；冷静|calmly; (take it easy)|(adj. rolig, roligt, rolige)|ˈʁoːlit|g silent.|tag det roligt; bare rolig|Tag det {roligt}, vi når det godt.|别着急，我们来得及。|Take it easy, we'll make it.|spoken|emotions
+farlig|adj||危险的|dangerous|farligt, farlige|ˈfɑːli|g silent.|farligt at; en farlig vej|Det er {farligt} at cykle uden lys.|不开灯骑车很危险。|It's dangerous to cycle without lights.||transport
+sikker|adj||安全的；确定的|safe; sure|sikkert, sikre|ˈseɡ̊ɐ||er du sikker?; et sikkert sted|Er du {sikker} på, at det er her?|你确定是这儿吗？|Are you sure it's here?||daily-life
+mulig|adj||可能的|possible|muligt, mulige|ˈmuːli|g silent.|så hurtigt som muligt; er det muligt?|Er det {muligt} at få en tid i dag?|今天能预约吗？|Is it possible to get an appointment today?||daily-life
+umulig|adj||不可能的|impossible|umuligt, umulige|uˈmuːˀli|Stress on -mu-.|det er umuligt|Det er næsten {umuligt} at finde parkering her.|在这里几乎不可能找到停车位。|It's almost impossible to find parking here.||daily-life
+vigtig|adj||重要的|important|vigtigt, vigtige|ˈveɡdi|g at end silent; i is [e].|det er vigtigt at|Det er {vigtigt} at tale dansk hver dag.|每天说丹麦语很重要。|It's important to speak Danish every day.||argumentation
+normal|adj||正常的|normal|normalt, normale|nɒˈmæːˀl|Stress on -mal.|helt normalt; som normalt|Det er helt {normalt} at føle sig træt i starten.|开始时感到疲惫是很正常的。|It's completely normal to feel tired at first.||argumentation
+almindelig|adj||普通的；常见的|ordinary, common|almindeligt, almindelige|alˈmenəli|d silent.|helt almindelig; almindeligvis|Det er en helt {almindelig} hverdag.|这是一个很普通的工作日。|It's a completely ordinary weekday.||daily-life
+særlig|adj||特别的|special, particular|særligt, særlige|ˈsɛɐ̯li|g silent.|ikke noget særligt; særlig god|Laver du noget {særligt} i weekenden?|你周末有什么特别安排吗？|Are you doing anything special at the weekend?||daily-life
+forskellig|adj||不同的|different, various|forskelligt, forskellige|fɒˈskɛlˀi|Stress on -skel-.|forskellige ting; meget forskellige|Vi har meget {forskellige} vaner.|我们的习惯很不一样。|We have very different habits.||argumentation
+samme|adj||相同的|same|(invariable)|ˈsɑmə||den samme; det samme som|Vi bor i {samme} opgang.|我们住在同一个楼道。|We live in the same stairwell.||daily-life
+anden|adj||其他的；第二|other; second|andet, andre|ˈanən|nd is [n].|en anden gang; noget andet; de andre|Kan vi tage det en {anden} gang?|我们能改天再说吗？|Can we do it another time?||discourse
+eneste|adj||唯一的|only|(invariable)|ˈeːnəsdə||den eneste; ikke den eneste|Jeg var den {eneste}, der ikke forstod vittigheden.|我是唯一没听懂笑话的人。|I was the only one who didn't get the joke.||discourse
+hel|adj||整个的；完整的|whole, entire|helt, hele|ˈheːˀl||hele dagen; hele tiden; en hel uge|Jeg har arbejdet {hele} dagen.|我工作了一整天。|I've worked all day.||time
+halv|adj||一半的|half|halvt, halve|ˈhalˀ|v silent.|en halv time; halv fem (= 4:30)|Vi mødes klokken {halv} fem.|我们四点半见。|We'll meet at half past four.||time
+kvart|n|en|一刻钟|quarter|(kvart over / i)|ˈkʰvɑːˀt||kvart over tre; kvart i fire|Toget kører {kvart} over syv.|火车七点一刻开。|The train leaves at quarter past seven.||time
+flot|adj||漂亮的；出色的|nice-looking, impressive|flot, flotte|ˈflʌt||flot vejr; flot klaret!|Det er {flot} vejr i dag.|今天天气真好。|It's lovely weather today.||weather,social
+smuk|adj||美丽的|beautiful|smukt, smukke|ˈsmɔk|u is [ɔ].|en smuk by; smuk natur|København er {smuk} om sommeren.|哥本哈根的夏天很美。|Copenhagen is beautiful in summer.||daily-life
+grim|adj||丑的|ugly|grimt, grimme|ˈɡʁamˀ|i is [a] after r.|grimt vejr; en grim bygning|Hvor er det {grimt} vejr i dag.|今天天气真糟糕。|What awful weather today.|spoken|weather
+dejlig|adj||美好的；令人愉快的|lovely, nice|dejligt, dejlige|ˈdɑjli|ej is [ɑj]; g silent.|dejligt vejr; det var dejligt|Det var {dejligt} at se dig igen.|再次见到你真好。|It was lovely to see you again.||social
+skøn|adj||美妙的|lovely, wonderful|skønt, skønne|ˈskøˀn||skønt vejr; et skønt sted|Hvor er det {skønt} at have fri!|放假真是太好了！|How lovely to have time off!|spoken|emotions
+rar|adj||令人愉快的；和蔼的|pleasant, nice|rart, rare|ˈʁɑːˀ||det er rart at; rare mennesker|Det er {rart} at komme hjem efter en lang dag.|忙碌一天后回到家真舒服。|It's nice to come home after a long day.||emotions
+irriterende|adj||烦人的|annoying|(invariable)|iʁiˈteːˀʁənə|Stress on -te-.|det er irriterende|Det er så {irriterende}, når toget er forsinket.|火车晚点真烦人。|It's so annoying when the train's late.||emotions
+ledig#2|adj||失业的|unemployed|ledigt, ledige|ˈleːði||være ledig; ledige|Han har været {ledig} i et halvt år.|他失业半年了。|He's been unemployed for six months.||work,society
+sulten efter|phr||渴望|hungry for, eager for|(fixed expression)|ˈsultn̩ ˈɛfdɐ||sulten efter at lære|Hun er {sulten} {efter} at lære nyt.|她渴望学习新东西。|She's hungry to learn new things.||emotions
+glad for|phr||喜欢；对…满意|fond of, happy with|(være glad for)|ˈɡlað fɒ||glad for sit job|Jeg er meget {glad} {for} mine kolleger.|我很喜欢我的同事们。|I'm very fond of my colleagues.||emotions,work
+træt af|phr||厌倦|tired of, fed up with|(være træt af)|ˈtʁat a|af reduced to [a].|træt af regnen|Jeg er {træt} {af} at vente på svar.|我受够了等回复。|I'm fed up with waiting for an answer.|spoken|emotions
+interesseret i|phr||对…感兴趣|interested in|(være interesseret i)|entʁəˈseːˀʁɐð i||interesseret i musik|Jeg er meget {interesseret} {i} dansk historie.|我对丹麦历史很感兴趣。|I'm very interested in Danish history.||emotions
+god til|phr||擅长|good at|(være god til)|ˈɡoð te||god til sprog|Hun er {god} {til} at lave mad.|她很会做饭。|She's good at cooking.||education
+dårlig til|phr||不擅长|bad at|(være dårlig til)|ˈdɒːli te||dårlig til at huske navne|Jeg er {dårlig} {til} at huske navne.|我不擅长记名字。|I'm bad at remembering names.||education
+vant til|phr||习惯于|used to|(være vant til)|ˈvanˀt te||blive vant til|Jeg er ved at blive {vant} {til} mørket.|我渐渐习惯了黑暗。|I'm getting used to the darkness.||emotions,culture
+bange for|phr||害怕|afraid of|(være bange for)|ˈbɑŋə fɒ||bange for at|Mange er {bange} {for} at lave fejl, når de taler dansk.|很多人说丹麦语时害怕犯错。|Many people are afraid of making mistakes when they speak Danish.||emotions
+fejl|n|en|错误|mistake, error|fejlen, fejl, fejlene|ˈfɑjˀl|ej is [ɑj].|lave en fejl; det er min fejl|Undskyld, det var min {fejl}.|对不起，是我的错。|Sorry, it was my mistake.||daily-life
+ting|n|en|东西；事情|thing|tingen, ting, tingene|ˈtʰeŋˀ|i is [e].|mange ting; en anden ting|Jeg har mange {ting} at lave i dag.|我今天有很多事要做。|I've got lots of things to do today.||daily-life
+måde|n|en|方式|way, manner|måden, måder, måderne|ˈmɔːðə|Soft d.|på den måde; på samme måde|Det er en god {måde} at lære dansk på.|这是学丹麦语的好方法。|It's a good way to learn Danish.||discourse
+grund|n|en|原因；地基|reason; ground, plot|grunden, grunde, grundene|ˈɡʁɔnˀ|d silent; u is [ɔ].|på grund af; af den grund|Hvad er {grunden} til, at du flyttede?|你搬家的原因是什么？|What's the reason you moved?||argumentation
+på grund af|prep||由于|because of|(fixed expression)|pʰʌ ˈɡʁɔnˀ a|af is [a].|på grund af vejret|Toget er forsinket {på} {grund} {af} sne.|火车因为下雪晚点了。|The train is delayed because of snow.||argumentation,transport
+idé|n|en|主意|idea|idéen, idéer, idéerne|iˈdeˀ|Stress on -dé.|en god idé; have en idé om|Det er en god {idé} at bestille bord.|订座是个好主意。|It's a good idea to book a table.||argumentation
+mening|n|en|意见；意义|opinion; meaning|meningen, meninger, meningerne|ˈmeːneŋ||efter min mening; give mening|Efter min {mening} er det for dyrt.|在我看来这太贵了。|In my opinion it's too expensive.||argumentation
+spørgsmål|n|et|问题|question|spørgsmålet, spørgsmål, spørgsmålene|ˈsbœɐ̯sˌmɔːˀl|g silent.|stille et spørgsmål; have et spørgsmål|Må jeg stille et {spørgsmål}?|我可以问个问题吗？|May I ask a question?||education
+svar|n|et|回答|answer|svaret, svar, svarene|ˈsvɑːˀ||få svar; svar på|Jeg venter stadig på {svar} fra kommunen.|我还在等市政府的回复。|I'm still waiting for an answer from the municipality.||public-services
+forskel|n|en|差别|difference|forskellen, forskelle, forskellene|ˈfɒːˌskɛlˀ|Stress on for-.|forskel på; der er stor forskel|Hvad er {forskellen} på 'nok' og 'vist'?|'nok' 和 'vist' 有什么区别？|What's the difference between 'nok' and 'vist'?||education
+mulighed|n|en|可能性；机会|possibility, opportunity|muligheden, muligheder, mulighederne|ˈmuːliˌheðˀ|g silent; final d soft.|have mulighed for; en god mulighed|Har du {mulighed} for at komme i morgen?|你明天有可能来吗？|Is it possible for you to come tomorrow?||daily-life
+plan|n|en|计划|plan|planen, planer, planerne|ˈplæːˀn||have planer; lave en plan|Har du nogen {planer} i weekenden?|你周末有计划吗？|Do you have any plans for the weekend?||daily-life
+lyst|n|en|兴致；欲望|desire, wish (have lyst til = feel like)|lysten|ˈløsd|y is [ø].|have lyst til; lyst til at|Har du {lyst} til at gå i biografen?|你想去看电影吗？|Do you feel like going to the cinema?||emotions
+råd|n|et|建议|advice|rådet, råd, rådene|ˈʁɔðˀ|Soft d.|give et råd; have råd til (= afford)|Kan du give mig et godt {råd}?|你能给我一个好建议吗？|Can you give me some good advice?||social
+have råd til|phr||买得起|to afford|(fixed expression)|ˈhæː ˈʁɔðˀ te||have råd til en bil|Vi har ikke {råd} {til} en større lejlighed.|我们负担不起更大的公寓。|We can't afford a bigger flat.||economy,housing
+held|n|et|运气|luck|heldet|ˈhɛlˀ|d silent.|held og lykke; have held|{Held} og lykke med eksamen!|祝你考试好运！|Good luck with the exam!||social
+uheld|n|et|意外；倒霉|accident, bad luck|uheldet, uheld|ˈuˌhɛlˀ|d silent.|et lille uheld; ved et uheld|Jeg slettede filen ved et {uheld}.|我不小心删除了文件。|I deleted the file by accident.||daily-life
+ulykke|n|en|事故|accident (serious)|ulykken, ulykker, ulykkerne|ˈuˌløɡ̊ə|y is [ø].|en trafikulykke|Der var en {ulykke} på motorvejen.|高速公路上发生了一起事故。|There was an accident on the motorway.||transport,news
